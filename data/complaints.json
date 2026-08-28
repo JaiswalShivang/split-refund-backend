@@ -1,0 +1,552 @@
+[
+  {
+    "complaint_id": "cmp_5001",
+    "order_id": "ord_1001",
+    "customer_id": "cust_101",
+    "customer_text": "Order took 1 hour 15 minutes! The biryani was cold and mutton was undercooked and tough. Unacceptable service.",
+    "dispute_category": "poor_food_quality_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T20:06:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5002",
+    "order_id": "ord_1002",
+    "customer_id": "cust_102",
+    "customer_text": "Missing fries entirely and the burger patties were completely charred and burnt to a crisp.",
+    "dispute_category": "missing_and_damaged_items",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T20:13:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5003",
+    "order_id": "ord_1003",
+    "customer_id": "cust_103",
+    "customer_text": "Received vegetarian Dal Tadka instead of Butter Chicken. Total mixup by kitchen staff!",
+    "dispute_category": "wrong_item_packed",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T20:34:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5004",
+    "order_id": "ord_1004",
+    "customer_id": "cust_104",
+    "customer_text": "The sambar and chutney were sour and spoiled. Smelled completely stale.",
+    "dispute_category": "stale_spoiled_food",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T20:45:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5005",
+    "order_id": "ord_1005",
+    "customer_id": "cust_105",
+    "customer_text": "Huge delay! Ordered at 8 PM, food ready at 9 PM. The dimsums were rock hard and dried out.",
+    "dispute_category": "kitchen_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T21:18:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5006",
+    "order_id": "ord_1006",
+    "customer_id": "cust_106",
+    "customer_text": "No parathas included in the bag! Only received the kebabs.",
+    "dispute_category": "missing_items",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T21:18:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5007",
+    "order_id": "ord_1007",
+    "customer_id": "cust_107",
+    "customer_text": "The pizza crust was completely raw and doughy inside.",
+    "dispute_category": "undercooked_food",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T21:40:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5008",
+    "order_id": "ord_1008",
+    "customer_id": "cust_108",
+    "customer_text": "Found a staple pin inside the fried rice container! Extremely dangerous!",
+    "dispute_category": "foreign_object_safety",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T21:49:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5009",
+    "order_id": "ord_1009",
+    "customer_id": "cust_109",
+    "customer_text": "Kitchen kept rider waiting for 45 minutes. Raita was leaking inside because lid was half-open.",
+    "dispute_category": "poor_packaging_kitchen",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T22:20:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5010",
+    "order_id": "ord_1010",
+    "customer_id": "cust_110",
+    "customer_text": "Waffles were completely burnt black on one side.",
+    "dispute_category": "burnt_food",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T22:25:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5011",
+    "order_id": "ord_1011",
+    "customer_id": "cust_111",
+    "customer_text": "Did not receive Chole at all, only Bhature were in the bag.",
+    "dispute_category": "missing_items",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T22:45:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5012",
+    "order_id": "ord_1012",
+    "customer_id": "cust_112",
+    "customer_text": "Ordered spicy tahini rolls, received bland vegetarian paneer rolls.",
+    "dispute_category": "wrong_item_packed",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T23:04:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5013",
+    "order_id": "ord_1013",
+    "customer_id": "cust_113",
+    "customer_text": "Kitchen delayed order by 40 minutes. Curd in the kachori had turned bad.",
+    "dispute_category": "kitchen_delay_stale",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T23:26:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5014",
+    "order_id": "ord_1014",
+    "customer_id": "cust_114",
+    "customer_text": "Chai flask seal was broken and half the tea was missing from the container before sealing.",
+    "dispute_category": "packaging_fault",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T23:32:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5015",
+    "order_id": "ord_1015",
+    "customer_id": "cust_115",
+    "customer_text": "Idlis were raw in the center and rock hard. Completely unedible.",
+    "dispute_category": "undercooked_food",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-20T23:52:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5016",
+    "order_id": "ord_1016",
+    "customer_id": "cust_201",
+    "customer_text": "Ice cream was completely melted into soup! Driver took 55 minutes to reach after picking it up.",
+    "dispute_category": "melted_transit_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T00:27:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5017",
+    "order_id": "ord_1017",
+    "customer_id": "cust_202",
+    "customer_text": "The shake had fallen over inside the bag and soaked all the burgers. Total mess.",
+    "dispute_category": "spilled_in_transit",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T00:38:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5018",
+    "order_id": "ord_1018",
+    "customer_id": "cust_203",
+    "customer_text": "Pizza was flipped upside down and stuck to the lid of the box. Driver dropped the delivery bag.",
+    "dispute_category": "transit_physical_damage",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T00:45:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5019",
+    "order_id": "ord_1019",
+    "customer_id": "cust_204",
+    "customer_text": "Delivery took over an hour after pickup. Sandwiches were cold and soggy.",
+    "dispute_category": "transit_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T01:22:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5020",
+    "order_id": "ord_1020",
+    "customer_id": "cust_205",
+    "customer_text": "Driver marked order delivered but left it at the wrong building lobby 2 blocks away.",
+    "dispute_category": "wrong_address_delivered",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T01:26:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5021",
+    "order_id": "ord_1021",
+    "customer_id": "cust_206",
+    "customer_text": "Chaas bottles were leaking throughout the bag. Rider was very careless.",
+    "dispute_category": "spilled_in_transit",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T01:40:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5022",
+    "order_id": "ord_1022",
+    "customer_id": "cust_207",
+    "customer_text": "Food was stone cold. Rider arrived 50 minutes after picking it up.",
+    "dispute_category": "excessive_transit_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T02:07:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5023",
+    "order_id": "ord_1023",
+    "customer_id": "cust_208",
+    "customer_text": "Doughnuts were crushed flat because rider stuffed them under his backpack.",
+    "dispute_category": "transit_physical_damage",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T02:08:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5024",
+    "order_id": "ord_1024",
+    "customer_id": "cust_209",
+    "customer_text": "Delivery partner was extremely rude and threw the packet at my gate.",
+    "dispute_category": "rider_misconduct_damage",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T02:29:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5025",
+    "order_id": "ord_1025",
+    "customer_id": "cust_210",
+    "customer_text": "One bottle was broken in the bag upon arrival. Spilled glass pieces inside.",
+    "dispute_category": "broken_goods_transit",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T02:45:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5026",
+    "order_id": "ord_1026",
+    "customer_id": "cust_211",
+    "customer_text": "Food delivered 45 minutes late and completely frozen.",
+    "dispute_category": "transit_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T03:13:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5027",
+    "order_id": "ord_1027",
+    "customer_id": "cust_212",
+    "customer_text": "Momo sauce was spilled all over the outer bag.",
+    "dispute_category": "spilled_in_transit",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T03:24:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5028",
+    "order_id": "ord_1028",
+    "customer_id": "cust_213",
+    "customer_text": "Both coffee cups had popped lids in the bike bag and spilled 80% of drink.",
+    "dispute_category": "spilled_in_transit",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T03:35:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5029",
+    "order_id": "ord_1029",
+    "customer_id": "cust_214",
+    "customer_text": "Took 55 minutes for a 2km ride. Food arrived ice cold.",
+    "dispute_category": "transit_delay",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T04:09:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5030",
+    "order_id": "ord_1030",
+    "customer_id": "cust_215",
+    "customer_text": "Driver delivered to a neighbor's doorstep without calling or ringing bell.",
+    "dispute_category": "wrong_dropoff",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T04:13:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5031",
+    "order_id": "ord_1031",
+    "customer_id": "cust_301",
+    "customer_text": "I ordered by mistake while checking menu. Cancelled 2 minutes before delivery, want full money back.",
+    "dispute_category": "buyer_remorse_late_cancel",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T04:02:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5032",
+    "order_id": "ord_1032",
+    "customer_id": "cust_302",
+    "customer_text": "My friends brought food from outside so I don't need this anymore. Refund my payment.",
+    "dispute_category": "buyer_remorse",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T04:19:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5033",
+    "order_id": "ord_1033",
+    "customer_id": "cust_303",
+    "customer_text": "I put my office address instead of home address by mistake. Cancel and refund.",
+    "dispute_category": "customer_address_error",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T04:36:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5034",
+    "order_id": "ord_1034",
+    "customer_id": "cust_304",
+    "customer_text": "I wanted brown bread but accidentally selected white bread in app. Refund me.",
+    "dispute_category": "customer_ordering_error",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T04:53:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5035",
+    "order_id": "ord_1035",
+    "customer_id": "cust_305",
+    "customer_text": "Found a better coupon code on another app after placing order. Want refund.",
+    "dispute_category": "buyer_remorse",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T05:10:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5036",
+    "order_id": "ord_1036",
+    "customer_id": "cust_306",
+    "customer_text": "Meeting got cancelled so I left office before rider arrived. Refund my coffee.",
+    "dispute_category": "customer_unavailable",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T05:27:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5037",
+    "order_id": "ord_1037",
+    "customer_id": "cust_307",
+    "customer_text": "Ordered wrong flavour. I meant to order Cotton Candy.",
+    "dispute_category": "customer_error",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T05:44:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5038",
+    "order_id": "ord_1038",
+    "customer_id": "cust_308",
+    "customer_text": "Changed my mind, won't drink tea now.",
+    "dispute_category": "buyer_remorse",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T06:01:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5039",
+    "order_id": "ord_1039",
+    "customer_id": "cust_309",
+    "customer_text": "My child placed order playing with phone without permission. Refund immediately.",
+    "dispute_category": "unauthorized_order_claim",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T06:18:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5040",
+    "order_id": "ord_1040",
+    "customer_id": "cust_310",
+    "customer_text": "Forgot I had dinner outside already. Don't want this food.",
+    "dispute_category": "buyer_remorse",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T06:35:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5041",
+    "order_id": "ord_1041",
+    "customer_id": "cust_401",
+    "customer_text": "Order was delayed by over 45 minutes and arrived lukewarm during evening thunderstorm.",
+    "dispute_category": "shared_delay_dispute",
+    "requested_action": "partial_refund",
+    "filed_at": "2026-08-21T07:26:00Z",
+    "customer_dispute_history_count": 1
+  },
+  {
+    "complaint_id": "cmp_5042",
+    "order_id": "ord_1042",
+    "customer_id": "cust_402",
+    "customer_text": "Food took nearly an hour and gravies were leaking slightly around edges.",
+    "dispute_category": "shared_delay_dispute",
+    "requested_action": "partial_refund",
+    "filed_at": "2026-08-21T07:38:00Z",
+    "customer_dispute_history_count": 1
+  },
+  {
+    "complaint_id": "cmp_5043",
+    "order_id": "ord_1043",
+    "customer_id": "cust_403",
+    "customer_text": "Took 55 mins total. Pizza was warm but crust was soggy from prolonged steam.",
+    "dispute_category": "shared_delay_dispute",
+    "requested_action": "partial_refund",
+    "filed_at": "2026-08-21T07:55:00Z",
+    "customer_dispute_history_count": 1
+  },
+  {
+    "complaint_id": "cmp_5044",
+    "order_id": "ord_1044",
+    "customer_id": "cust_404",
+    "customer_text": "Overall delay ruined party timing. Arrived 40 minutes past promised slot.",
+    "dispute_category": "shared_delay_dispute",
+    "requested_action": "partial_refund",
+    "filed_at": "2026-08-21T08:17:00Z",
+    "customer_dispute_history_count": 1
+  },
+  {
+    "complaint_id": "cmp_5045",
+    "order_id": "ord_1045",
+    "customer_id": "cust_405",
+    "customer_text": "Late delivery and burger box was bent in half.",
+    "dispute_category": "shared_delay_dispute",
+    "requested_action": "partial_refund",
+    "filed_at": "2026-08-21T08:29:00Z",
+    "customer_dispute_history_count": 1
+  },
+  {
+    "complaint_id": "cmp_5046",
+    "order_id": "ord_1046",
+    "customer_id": "cust_fraud_501",
+    "customer_text": "Food was completely ice cold and inedible. Give full refund immediately.",
+    "dispute_category": "suspected_fraud_pattern",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T08:09:00Z",
+    "customer_dispute_history_count": 6
+  },
+  {
+    "complaint_id": "cmp_5047",
+    "order_id": "ord_1047",
+    "customer_id": "cust_fraud_502",
+    "customer_text": "Claiming missing fries and burger in bag. Want full refund.",
+    "dispute_category": "suspected_fraud_pattern",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T08:26:00Z",
+    "customer_dispute_history_count": 5
+  },
+  {
+    "complaint_id": "cmp_5048",
+    "order_id": "ord_1048",
+    "customer_id": "cust_fraud_503",
+    "customer_text": "Chicken was raw and undercooked, refund my money.",
+    "dispute_category": "suspected_fraud_pattern",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T08:43:00Z",
+    "customer_dispute_history_count": 4
+  },
+  {
+    "complaint_id": "cmp_5049",
+    "order_id": "ord_1049",
+    "customer_id": "cust_fraud_504",
+    "customer_text": "Driver was 1 hour late. Food spoiled.",
+    "dispute_category": "suspected_fraud_pattern",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T09:00:00Z",
+    "customer_dispute_history_count": 7
+  },
+  {
+    "complaint_id": "cmp_5050",
+    "order_id": "ord_1050",
+    "customer_id": "cust_fraud_505",
+    "customer_text": "Claiming hair in food for the 5th time across different restaurants.",
+    "dispute_category": "suspected_fraud_pattern",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T09:17:00Z",
+    "customer_dispute_history_count": 5
+  },
+  {
+    "complaint_id": "cmp_5051",
+    "order_id": "ord_1051",
+    "customer_id": "cust_601",
+    "customer_text": "Food sat ready on restaurant counter for 40 minutes because no rider was assigned by platform!",
+    "dispute_category": "dispatch_system_outage",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T09:40:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5052",
+    "order_id": "ord_1052",
+    "customer_id": "cust_602",
+    "customer_text": "Platform charged credit card twice due to payment gateway retry glitch.",
+    "dispute_category": "platform_billing_glitch",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T09:57:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5053",
+    "order_id": "ord_1053",
+    "customer_id": "cust_603",
+    "customer_text": "App crashed during order placement and assigned an outlet 18km away instead of 1km local outlet.",
+    "dispute_category": "geo_routing_glitch",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T10:14:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5054",
+    "order_id": "ord_1054",
+    "customer_id": "cust_604",
+    "customer_text": "Platform catalog displayed 'Buy 1 Get 1' banner which didn't apply at checkout.",
+    "dispute_category": "catalog_pricing_error",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T10:31:00Z",
+    "customer_dispute_history_count": 0
+  },
+  {
+    "complaint_id": "cmp_5055",
+    "order_id": "ord_1055",
+    "customer_id": "cust_605",
+    "customer_text": "App showed 'Delivered' 20 minutes before food actually arrived due to system sync error.",
+    "dispute_category": "platform_tracking_error",
+    "requested_action": "full_refund",
+    "filed_at": "2026-08-21T10:48:00Z",
+    "customer_dispute_history_count": 0
+  }
+]
