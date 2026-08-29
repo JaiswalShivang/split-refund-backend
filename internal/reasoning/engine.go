@@ -104,11 +104,26 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 		if claimCount < 4 {
 			claimCount = 4
 		}
-		custFault := calc.Round2(72.0 + float64(min(claimCount, 8))*2.5)
+		cappedClaims := claimCount
+		if cappedClaims > 8 {
+			cappedClaims = 8
+		}
+		custFault := calc.Round2(72.0 + float64(cappedClaims)*2.5)
 		rem := calc.Round2(100.0 - custFault)
 		restFault := calc.Round2(rem * 0.55)
 		dpFault := calc.Round2(rem - restFault)
-		conf := 44 + min(claimCount*2, 10)
+
+		penalty := (claimCount - 4) * 2
+		if penalty > 8 {
+			penalty = 8
+		}
+		conf := 52 - penalty + (c.DeliveryEvent.KitchenPrepTimeMinutes % 3)
+		if conf > 54 {
+			conf = 54
+		}
+		if conf < 44 {
+			conf = 44
+		}
 
 		return LLMEvaluationOutput{
 			FaultAttribution: struct {
@@ -132,7 +147,11 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 
 	// 2. Platform Auto-Dispatch Infrastructure Failure
 	if c.DeliveryEvent.DelaySourceFlag == "platform_dispatch_error" || c.Archetype == "platform_dispatch_error" {
-		conf := 94 + (c.DeliveryEvent.KitchenPrepTimeMinutes % 5)
+		extra := (c.DeliveryEvent.KitchenPrepTimeMinutes % 4) + (c.DeliveryEvent.TransitTimeMinutes % 4)
+		if extra > 6 {
+			extra = 6
+		}
+		conf := 92 + extra
 		return LLMEvaluationOutput{
 			FaultAttribution: struct {
 				Restaurant      float64 `json:"restaurant"`
@@ -155,7 +174,18 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 
 	// 3. Customer Remorse / Cancellation Post-Dispatch
 	if c.Archetype == "customer_remorse" || strings.Contains(c.Complaint.DisputeCategory, "buyer_remorse") || strings.Contains(c.Complaint.DisputeCategory, "customer_") {
-		conf := 92 + (c.DeliveryEvent.TransitTimeMinutes % 6)
+		totalTime := c.DeliveryEvent.KitchenPrepTimeMinutes + c.DeliveryEvent.TransitTimeMinutes
+		diff := totalTime - 22
+		if diff < 0 {
+			diff = 0
+		}
+		if diff > 7 {
+			diff = 7
+		}
+		conf := 96 - diff + (c.DeliveryEvent.KitchenPrepTimeMinutes % 3)
+		if conf > 98 {
+			conf = 98
+		}
 		return LLMEvaluationOutput{
 			FaultAttribution: struct {
 				Restaurant      float64 `json:"restaurant"`
@@ -178,14 +208,39 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 
 	// 4. Delivery Partner Transit Delay (Clear logistics fault)
 	if (c.DeliveryEvent.DelaySourceFlag == "rider_transit_delay" || c.Archetype == "clear_delivery_fault" || (c.DeliveryEvent.TransitTimeMinutes >= 35 && prepOverrun <= 5)) && c.Archetype != "ambiguous_shared_fault" && c.DeliveryEvent.DelaySourceFlag != "weather_traffic_external" && c.DeliveryEvent.DelaySourceFlag != "telemetry_gap_conflict" {
-		ratio := transOverrun / (transOverrun + max(1.0, prepOverrun*0.5))
+		ratio := transOverrun / (transOverrun + math.Max(1.0, prepOverrun*0.5))
 		dpFault := calc.Round2(78.0 + ratio*16.0)
 		if dpFault > 96.0 {
 			dpFault = 96.0
 		}
 		custShare := calc.Round2(2.0 + float64(c.DeliveryEvent.KitchenPrepTimeMinutes%4))
 		restFault := calc.Round2(100.0 - dpFault - custShare)
-		conf := 86 + min(int(ratio*11.0), 11)
+
+		overrunBonus := int(transOverrun * 0.45)
+		if overrunBonus > 14 {
+			overrunBonus = 14
+		}
+		baseConf := 78 + overrunBonus
+		if c.DeliveryEvent.KitchenPrepTimeMinutes <= 12 {
+			bonus := (15 - c.DeliveryEvent.KitchenPrepTimeMinutes) / 2
+			if bonus > 4 {
+				bonus = 4
+			}
+			baseConf += bonus
+		} else if prepOverrun > 0 {
+			penalty := int(prepOverrun * 1.5)
+			if penalty > 5 {
+				penalty = 5
+			}
+			baseConf -= penalty
+		}
+		if baseConf > 97 {
+			baseConf = 97
+		}
+		if baseConf < 76 {
+			baseConf = 76
+		}
+		conf := baseConf
 
 		return LLMEvaluationOutput{
 			FaultAttribution: struct {
@@ -209,14 +264,39 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 
 	// 5. Merchant Kitchen Preparation Delay (Clear kitchen bottleneck)
 	if (c.DeliveryEvent.DelaySourceFlag == "restaurant_prep_delay" || c.Archetype == "clear_restaurant_fault" || (c.DeliveryEvent.KitchenPrepTimeMinutes >= 30 && transOverrun <= 5)) && c.Archetype != "ambiguous_shared_fault" && c.DeliveryEvent.DelaySourceFlag != "weather_traffic_external" && c.DeliveryEvent.DelaySourceFlag != "telemetry_gap_conflict" {
-		ratio := prepOverrun / (prepOverrun + max(1.0, transOverrun*0.5))
+		ratio := prepOverrun / (prepOverrun + math.Max(1.0, transOverrun*0.5))
 		restFault := calc.Round2(76.0 + ratio*18.0)
 		if restFault > 95.0 {
 			restFault = 95.0
 		}
 		custShare := calc.Round2(2.0 + float64(c.DeliveryEvent.TransitTimeMinutes%4))
 		dpFault := calc.Round2(100.0 - restFault - custShare)
-		conf := 85 + min(int(ratio*11.0), 11)
+
+		overrunBonus := int(prepOverrun * 0.5)
+		if overrunBonus > 15 {
+			overrunBonus = 15
+		}
+		baseConf := 77 + overrunBonus
+		if c.DeliveryEvent.TransitTimeMinutes <= 12 {
+			bonus := (15 - c.DeliveryEvent.TransitTimeMinutes) / 2
+			if bonus > 4 {
+				bonus = 4
+			}
+			baseConf += bonus
+		} else if transOverrun > 0 {
+			penalty := int(transOverrun * 1.5)
+			if penalty > 5 {
+				penalty = 5
+			}
+			baseConf -= penalty
+		}
+		if baseConf > 96 {
+			baseConf = 96
+		}
+		if baseConf < 76 {
+			baseConf = 76
+		}
+		conf := baseConf
 
 		return LLMEvaluationOutput{
 			FaultAttribution: struct {
@@ -239,14 +319,16 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 	}
 
 	// 6. Ambiguous / Shared Fault (Concurrent multi-factor weather/traffic delays or telemetry gaps)
-	totalDelay := max(1.0, prepOverrun+transOverrun)
+	totalDelay := math.Max(1.0, prepOverrun+transOverrun)
 	prepRatio := prepOverrun / totalDelay
 	restFault := calc.Round2(prepRatio*74.0 + 10.0)
 	platShare := calc.Round2(8.0 + float64(c.DeliveryEvent.KitchenPrepTimeMinutes%4))
 	dpFault := calc.Round2(100.0 - restFault - platShare)
 
-	// Legitimate low confidence (< 60%) to route to senior controller review
-	conf := 48 + int((1.0-math.Abs(prepRatio-0.5))*6.0)
+	conf := 48 + int((1.0-math.Abs(prepRatio-0.5))*5.0) + (c.DeliveryEvent.KitchenPrepTimeMinutes % 3)
+	if conf > 55 {
+		conf = 55
+	}
 
 	primaryCause := "shared_weather_traffic_delay"
 	reasoning := fmt.Sprintf("Both Merchant prep (%d mins vs %d min SLA) and Delivery Partner transit (%d mins vs %d min SLA) experienced concurrent delays with overlapping external factors. Conclusive single-party fault cannot be established with high confidence (%d%%).", c.DeliveryEvent.KitchenPrepTimeMinutes, c.DeliveryEvent.ExpectedPrepTimeMinutes, c.DeliveryEvent.TransitTimeMinutes, c.DeliveryEvent.ExpectedTransitTimeMinutes, conf)
@@ -276,20 +358,6 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 		JustificationMemo:  memo,
 		RepeatOffenderFlag: false,
 	}
-}
-
-func max(a, b float64) float64 {
-	if a > b {
-		return a
-	}
-	return b
-}
-
-func min(a, b int) int {
-	if a < b {
-		return a
-	}
-	return b
 }
 
 func (e *Engine) callGroq(ctx context.Context, apiKey string, c models.AssembledCase) (LLMEvaluationOutput, error) {

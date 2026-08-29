@@ -21,8 +21,13 @@ CRITICAL INVESTIGATION RULES:
 4. If customer cancelled after food was prepared on-time with zero defects, fault is 100% customer (no merchant/rider chargeback).
 5. If platform dispatch failed to assign a rider on-time, platform absorbs 100% of the reversal.
 6. AMBIGUOUS CASES & TELEMETRY CONFLICTS: When evidence is conflicting, incomplete, exhibits telemetry gaps/timestamp disagreements, or both kitchen prep and rider transit suffer concurrent moderate delays without a clear single culprit, allocate fault proportionally across responsible parties and set confidence BELOW 60% (e.g., 45-55) to route to human controller review.
-7. The four fault percentages MUST sum to 100.
-8. Return ONLY a valid JSON object matching the requested schema. No markdown backticks, no preamble.`
+7. DYNAMIC CONFIDENCE SCORING: Compute confidence genuinely per case based on evidence clarity (do NOT use a constant number like 95%):
+   - 94-98%: Massive unilateral SLA breach (>20 min overrun) with fast counterparty fulfillment (<=12 min) and complete telemetry.
+   - 85-93%: Clear unilateral breach (10-20 min overrun) with normal counterparty performance.
+   - 76-84%: Moderate breach (5-10 min overrun) or minor secondary friction from counterparty.
+   - 45-58%: Ambiguous signals, telemetry gaps, or high customer dispute velocity (>=4 disputes).
+8. The four fault percentages MUST sum to 100.
+9. Return ONLY a valid JSON object matching the requested schema. No markdown backticks, no preamble.`
 
 type LLMEvaluationOutput struct {
 	FaultAttribution struct {

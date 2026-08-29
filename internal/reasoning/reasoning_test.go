@@ -25,9 +25,11 @@ func TestReasoningEngine_AllArchetypes(t *testing.T) {
 	}
 
 	testedArchetypes := make(map[string]bool)
+	uniqueConfidenceScores := make(map[int]int)
 
 	for _, c := range cases {
 		decision := engine.EvaluateCase(ctx, c)
+		uniqueConfidenceScores[decision.Confidence]++
 
 		if decision.CaseID == "" || decision.OrderID != c.Order.OrderID {
 			t.Errorf("Invalid decision metadata for %s", c.Order.OrderID)
@@ -90,6 +92,12 @@ func TestReasoningEngine_AllArchetypes(t *testing.T) {
 		}
 
 		testedArchetypes[c.Archetype] = true
+	}
+
+	t.Logf("Evaluated %d cases. Unique confidence scores (%d distinct values): %v", len(cases), len(uniqueConfidenceScores), uniqueConfidenceScores)
+
+	if len(uniqueConfidenceScores) < 6 {
+		t.Errorf("Expected dynamic confidence variation across dataset, but only found %d distinct scores: %v", len(uniqueConfidenceScores), uniqueConfidenceScores)
 	}
 
 	expectedList := []string{
