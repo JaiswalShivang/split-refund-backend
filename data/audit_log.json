@@ -1,1 +1,2929 @@
-[]
+[
+  {
+    "case_id": "case_ord_1001",
+    "order_id": "ord_1001",
+    "complaint_id": "cmp_5001",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 50,
+      "delivery_partner": 50,
+      "platform": 0,
+      "customer": 0
+    },
+    "confidence": 95,
+    "status": "MANUALLY_OVERRIDDEN",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (48 mins) exceeded standard SLA (15 mins) by 33 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Paradise Biryani Hub due to verified Merchant preparation bottleneck (48 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_101",
+        "party_name": "Paradise Biryani Hub",
+        "original_amount": 650,
+        "fault_percentage": 50,
+        "reversal_amount": 325,
+        "net_retained": 325
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_201",
+        "party_name": "Rider 201",
+        "original_amount": 120,
+        "fault_percentage": 50,
+        "reversal_amount": 60,
+        "net_retained": 60
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 80,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 80
+      }
+    ],
+    "total_refund_to_customer": 385,
+    "total_dispute_amount": 850,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z",
+    "human_override": {
+      "overridden_by": "Senior Controller Jaiswal",
+      "overridden_at": "2026-08-29T02:57:21Z",
+      "fault_attribution": {
+        "restaurant": 50,
+        "delivery_partner": 50,
+        "platform": 0,
+        "customer": 0
+      },
+      "reviewer_notes": "Shared adjustment approved.",
+      "approved_status": "MANUALLY_OVERRIDDEN"
+    }
+  },
+  {
+    "case_id": "case_ord_1002",
+    "order_id": "ord_1002",
+    "complaint_id": "cmp_5002",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.25,
+      "delivery_partner": 4.75,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (38 mins) exceeded standard SLA (15 mins) by 23 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Truffles Gourmet Burgers due to verified Merchant preparation bottleneck (38 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_102",
+        "party_name": "Truffles Gourmet Burgers",
+        "original_amount": 540,
+        "fault_percentage": 93.25,
+        "reversal_amount": 503.55,
+        "net_retained": 36.45
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_202",
+        "party_name": "Rider 202",
+        "original_amount": 110,
+        "fault_percentage": 4.75,
+        "reversal_amount": 5.23,
+        "net_retained": 104.77
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 508.78,
+    "total_dispute_amount": 720,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 202",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 104.77,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1003",
+    "order_id": "ord_1003",
+    "complaint_id": "cmp_5003",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.36,
+      "delivery_partner": 4.64,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (42 mins) exceeded standard SLA (15 mins) by 27 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Punjab Grill \u0026 Tandoor due to verified Merchant preparation bottleneck (42 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_103",
+        "party_name": "Punjab Grill \u0026 Tandoor",
+        "original_amount": 660,
+        "fault_percentage": 93.36,
+        "reversal_amount": 616.18,
+        "net_retained": 43.82
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_203",
+        "party_name": "Rider 203",
+        "original_amount": 120,
+        "fault_percentage": 4.64,
+        "reversal_amount": 5.57,
+        "net_retained": 114.43
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 80,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 80
+      }
+    ],
+    "total_refund_to_customer": 621.75,
+    "total_dispute_amount": 860,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 203",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 114.43,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1004",
+    "order_id": "ord_1004",
+    "complaint_id": "cmp_5004",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.18,
+      "delivery_partner": 4.82,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (36 mins) exceeded standard SLA (15 mins) by 21 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Dosa Planet \u0026 South Kitchen due to verified Merchant preparation bottleneck (36 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_104",
+        "party_name": "Dosa Planet \u0026 South Kitchen",
+        "original_amount": 330,
+        "fault_percentage": 93.18,
+        "reversal_amount": 307.49,
+        "net_retained": 22.51
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_204",
+        "party_name": "Rider 204",
+        "original_amount": 70,
+        "fault_percentage": 4.82,
+        "reversal_amount": 3.37,
+        "net_retained": 66.63
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 310.86,
+    "total_dispute_amount": 440,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 204",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 66.63,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1005",
+    "order_id": "ord_1005",
+    "complaint_id": "cmp_5005",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.53,
+      "delivery_partner": 4.47,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (52 mins) exceeded standard SLA (15 mins) by 37 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Wok Express \u0026 Dimsum House due to verified Merchant preparation bottleneck (52 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_105",
+        "party_name": "Wok Express \u0026 Dimsum House",
+        "original_amount": 510,
+        "fault_percentage": 93.53,
+        "reversal_amount": 477,
+        "net_retained": 33
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_205",
+        "party_name": "Rider 205",
+        "original_amount": 110,
+        "fault_percentage": 4.47,
+        "reversal_amount": 4.92,
+        "net_retained": 105.08
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 481.92,
+    "total_dispute_amount": 690,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 205",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 105.08,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1006",
+    "order_id": "ord_1006",
+    "complaint_id": "cmp_5006",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.14,
+      "delivery_partner": 4.86,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (35 mins) exceeded standard SLA (15 mins) by 20 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Kebab \u0026 Curries Factory due to verified Merchant preparation bottleneck (35 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_106",
+        "party_name": "Kebab \u0026 Curries Factory",
+        "original_amount": 440,
+        "fault_percentage": 93.14,
+        "reversal_amount": 409.82,
+        "net_retained": 30.18
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_206",
+        "party_name": "Rider 206",
+        "original_amount": 90,
+        "fault_percentage": 4.86,
+        "reversal_amount": 4.37,
+        "net_retained": 85.63
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 414.19,
+    "total_dispute_amount": 590,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 206",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 85.63,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1007",
+    "order_id": "ord_1007",
+    "complaint_id": "cmp_5007",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.31,
+      "delivery_partner": 4.69,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (40 mins) exceeded standard SLA (15 mins) by 25 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Pizza Roma Woodfire due to verified Merchant preparation bottleneck (40 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_107",
+        "party_name": "Pizza Roma Woodfire",
+        "original_amount": 580,
+        "fault_percentage": 93.31,
+        "reversal_amount": 541.2,
+        "net_retained": 38.8
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_207",
+        "party_name": "Rider 207",
+        "original_amount": 110,
+        "fault_percentage": 4.69,
+        "reversal_amount": 5.16,
+        "net_retained": 104.84
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 546.36,
+    "total_dispute_amount": 760,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 207",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 104.84,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1008",
+    "order_id": "ord_1008",
+    "complaint_id": "cmp_5008",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93,
+      "delivery_partner": 5,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (32 mins) exceeded standard SLA (15 mins) by 17 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Mainland China Delights due to verified Merchant preparation bottleneck (32 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_108",
+        "party_name": "Mainland China Delights",
+        "original_amount": 490,
+        "fault_percentage": 93,
+        "reversal_amount": 455.7,
+        "net_retained": 34.3
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_208",
+        "party_name": "Rider 208",
+        "original_amount": 100,
+        "fault_percentage": 5,
+        "reversal_amount": 5,
+        "net_retained": 95
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 460.7,
+    "total_dispute_amount": 650,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 208",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 95,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1009",
+    "order_id": "ord_1009",
+    "complaint_id": "cmp_5009",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.44,
+      "delivery_partner": 4.56,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (46 mins) exceeded standard SLA (15 mins) by 31 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Biryani Blues due to verified Merchant preparation bottleneck (46 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_109",
+        "party_name": "Biryani Blues",
+        "original_amount": 570,
+        "fault_percentage": 93.44,
+        "reversal_amount": 532.61,
+        "net_retained": 37.39
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_209",
+        "party_name": "Rider 209",
+        "original_amount": 110,
+        "fault_percentage": 4.56,
+        "reversal_amount": 5.02,
+        "net_retained": 104.98
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 537.63,
+    "total_dispute_amount": 750,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 209",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 104.98,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1010",
+    "order_id": "ord_1010",
+    "complaint_id": "cmp_5010",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.1,
+      "delivery_partner": 4.9,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (34 mins) exceeded standard SLA (15 mins) by 19 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account The Belgian Waffle Co due to verified Merchant preparation bottleneck (34 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_110",
+        "party_name": "The Belgian Waffle Co",
+        "original_amount": 410,
+        "fault_percentage": 93.1,
+        "reversal_amount": 381.71,
+        "net_retained": 28.29
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_210",
+        "party_name": "Rider 210",
+        "original_amount": 90,
+        "fault_percentage": 4.9,
+        "reversal_amount": 4.41,
+        "net_retained": 85.59
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 50,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 50
+      }
+    ],
+    "total_refund_to_customer": 386.12,
+    "total_dispute_amount": 550,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 210",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 85.59,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1011",
+    "order_id": "ord_1011",
+    "complaint_id": "cmp_5011",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.22,
+      "delivery_partner": 4.78,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (37 mins) exceeded standard SLA (15 mins) by 22 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Bikanervala Sweets \u0026 Snacks due to verified Merchant preparation bottleneck (37 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_111",
+        "party_name": "Bikanervala Sweets \u0026 Snacks",
+        "original_amount": 480,
+        "fault_percentage": 93.22,
+        "reversal_amount": 447.46,
+        "net_retained": 32.54
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_211",
+        "party_name": "Rider 211",
+        "original_amount": 100,
+        "fault_percentage": 4.78,
+        "reversal_amount": 4.78,
+        "net_retained": 95.22
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 452.24,
+    "total_dispute_amount": 640,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 211",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 95.22,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1012",
+    "order_id": "ord_1012",
+    "complaint_id": "cmp_5012",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.28,
+      "delivery_partner": 4.72,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (39 mins) exceeded standard SLA (15 mins) by 24 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Beirut Shawarma \u0026 Grill due to verified Merchant preparation bottleneck (39 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_112",
+        "party_name": "Beirut Shawarma \u0026 Grill",
+        "original_amount": 460,
+        "fault_percentage": 93.28,
+        "reversal_amount": 429.09,
+        "net_retained": 30.91
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_212",
+        "party_name": "Rider 212",
+        "original_amount": 95,
+        "fault_percentage": 4.72,
+        "reversal_amount": 4.48,
+        "net_retained": 90.52
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 55,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 55
+      }
+    ],
+    "total_refund_to_customer": 433.57,
+    "total_dispute_amount": 610,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 212",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 90.52,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1013",
+    "order_id": "ord_1013",
+    "complaint_id": "cmp_5013",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.4,
+      "delivery_partner": 4.6,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (44 mins) exceeded standard SLA (15 mins) by 29 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Haldiram's Express due to verified Merchant preparation bottleneck (44 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_113",
+        "party_name": "Haldiram's Express",
+        "original_amount": 360,
+        "fault_percentage": 93.4,
+        "reversal_amount": 336.24,
+        "net_retained": 23.76
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_213",
+        "party_name": "Rider 213",
+        "original_amount": 80,
+        "fault_percentage": 4.6,
+        "reversal_amount": 3.68,
+        "net_retained": 76.32
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 339.92,
+    "total_dispute_amount": 480,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 213",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 76.32,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1014",
+    "order_id": "ord_1014",
+    "complaint_id": "cmp_5014",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.05,
+      "delivery_partner": 4.95,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (33 mins) exceeded standard SLA (15 mins) by 18 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Chai Point Snacks due to verified Merchant preparation bottleneck (33 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_114",
+        "party_name": "Chai Point Snacks",
+        "original_amount": 370,
+        "fault_percentage": 93.05,
+        "reversal_amount": 344.29,
+        "net_retained": 25.71
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_214",
+        "party_name": "Rider 214",
+        "original_amount": 85,
+        "fault_percentage": 4.95,
+        "reversal_amount": 4.21,
+        "net_retained": 80.79
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 45,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 45
+      }
+    ],
+    "total_refund_to_customer": 348.5,
+    "total_dispute_amount": 500,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 214",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 80.79,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1015",
+    "order_id": "ord_1015",
+    "complaint_id": "cmp_5015",
+    "archetype": "clear_restaurant_fault",
+    "fault_attribution": {
+      "restaurant": 93.18,
+      "delivery_partner": 4.82,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 95,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "restaurant_prep_delay",
+    "reasoning": "Merchant prep time (36 mins) exceeded standard SLA (15 mins) by 21 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
+    "justification_memo": "Deduction of refund applied to Merchant account Madras Tiffin Room due to verified Merchant preparation bottleneck (36 mins vs 15 min SLA).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_115",
+        "party_name": "Madras Tiffin Room",
+        "original_amount": 345,
+        "fault_percentage": 93.18,
+        "reversal_amount": 321.47,
+        "net_retained": 23.53
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_215",
+        "party_name": "Rider 215",
+        "original_amount": 75,
+        "fault_percentage": 4.82,
+        "reversal_amount": 3.62,
+        "net_retained": 71.38
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 325.09,
+    "total_dispute_amount": 460,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 215",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 71.38,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1016",
+    "order_id": "ord_1016",
+    "complaint_id": "cmp_5016",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.4,
+      "delivery_partner": 93.6,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Cream Stone Ice Cream) in 12 mins (SLA: 15m). Transit duration reached 54 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (54 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 301; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_201",
+        "party_name": "Cream Stone Ice Cream",
+        "original_amount": 490,
+        "fault_percentage": 4.4,
+        "reversal_amount": 21.56,
+        "net_retained": 468.44
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_301",
+        "party_name": "Delivery Partner 301",
+        "original_amount": 100,
+        "fault_percentage": 93.6,
+        "reversal_amount": 93.6,
+        "net_retained": 6.4
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 115.16,
+    "total_dispute_amount": 650,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Cream Stone Ice Cream",
+    "protected_party_type": "restaurant",
+    "protected_amount": 468.44,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1017",
+    "order_id": "ord_1017",
+    "complaint_id": "cmp_5017",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.47,
+      "delivery_partner": 93.53,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Burger King) in 12 mins (SLA: 15m). Transit duration reached 48 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (48 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 302; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_202",
+        "party_name": "Burger King",
+        "original_amount": 620,
+        "fault_percentage": 4.47,
+        "reversal_amount": 27.71,
+        "net_retained": 592.29
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_302",
+        "party_name": "Delivery Partner 302",
+        "original_amount": 130,
+        "fault_percentage": 93.53,
+        "reversal_amount": 121.59,
+        "net_retained": 8.41
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 80,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 80
+      }
+    ],
+    "total_refund_to_customer": 149.3,
+    "total_dispute_amount": 830,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Burger King",
+    "protected_party_type": "restaurant",
+    "protected_amount": 592.29,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1018",
+    "order_id": "ord_1018",
+    "complaint_id": "cmp_5018",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.67,
+      "delivery_partner": 93.33,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Domino's Pizza) in 12 mins (SLA: 15m). Transit duration reached 38 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (38 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 303; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_203",
+        "party_name": "Domino's Pizza",
+        "original_amount": 500,
+        "fault_percentage": 4.67,
+        "reversal_amount": 23.35,
+        "net_retained": 476.65
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_303",
+        "party_name": "Delivery Partner 303",
+        "original_amount": 100,
+        "fault_percentage": 93.33,
+        "reversal_amount": 93.33,
+        "net_retained": 6.67
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 116.68,
+    "total_dispute_amount": 660,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Domino's Pizza",
+    "protected_party_type": "restaurant",
+    "protected_amount": 476.65,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1019",
+    "order_id": "ord_1019",
+    "complaint_id": "cmp_5019",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.36,
+      "delivery_partner": 93.64,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Subway Fresh Sandwiches) in 12 mins (SLA: 15m). Transit duration reached 58 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (58 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 304; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_204",
+        "party_name": "Subway Fresh Sandwiches",
+        "original_amount": 560,
+        "fault_percentage": 4.36,
+        "reversal_amount": 24.42,
+        "net_retained": 535.58
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_304",
+        "party_name": "Delivery Partner 304",
+        "original_amount": 110,
+        "fault_percentage": 93.64,
+        "reversal_amount": 103,
+        "net_retained": 7
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 127.42,
+    "total_dispute_amount": 740,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Subway Fresh Sandwiches",
+    "protected_party_type": "restaurant",
+    "protected_amount": 535.58,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1020",
+    "order_id": "ord_1020",
+    "complaint_id": "cmp_5020",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.52,
+      "delivery_partner": 93.48,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Nando's Flame Grilled Chicken) in 12 mins (SLA: 15m). Transit duration reached 45 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (45 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 305; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_205",
+        "party_name": "Nando's Flame Grilled Chicken",
+        "original_amount": 490,
+        "fault_percentage": 4.52,
+        "reversal_amount": 22.15,
+        "net_retained": 467.85
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_305",
+        "party_name": "Delivery Partner 305",
+        "original_amount": 100,
+        "fault_percentage": 93.48,
+        "reversal_amount": 93.48,
+        "net_retained": 6.52
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 115.63,
+    "total_dispute_amount": 650,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Nando's Flame Grilled Chicken",
+    "protected_party_type": "restaurant",
+    "protected_amount": 467.85,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1021",
+    "order_id": "ord_1021",
+    "complaint_id": "cmp_5021",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.57,
+      "delivery_partner": 93.43,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Behrouz Biryani) in 12 mins (SLA: 15m). Transit duration reached 42 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (42 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 306; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_206",
+        "party_name": "Behrouz Biryani",
+        "original_amount": 450,
+        "fault_percentage": 4.57,
+        "reversal_amount": 20.57,
+        "net_retained": 429.43
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_306",
+        "party_name": "Delivery Partner 306",
+        "original_amount": 95,
+        "fault_percentage": 93.43,
+        "reversal_amount": 88.76,
+        "net_retained": 6.24
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 55,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 55
+      }
+    ],
+    "total_refund_to_customer": 109.33,
+    "total_dispute_amount": 600,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Behrouz Biryani",
+    "protected_party_type": "restaurant",
+    "protected_amount": 429.43,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1022",
+    "order_id": "ord_1022",
+    "complaint_id": "cmp_5022",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.42,
+      "delivery_partner": 93.58,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (California Burrito) in 12 mins (SLA: 15m). Transit duration reached 52 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (52 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 307; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_207",
+        "party_name": "California Burrito",
+        "original_amount": 530,
+        "fault_percentage": 4.42,
+        "reversal_amount": 23.43,
+        "net_retained": 506.57
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_307",
+        "party_name": "Delivery Partner 307",
+        "original_amount": 105,
+        "fault_percentage": 93.58,
+        "reversal_amount": 98.26,
+        "net_retained": 6.74
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 65,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 65
+      }
+    ],
+    "total_refund_to_customer": 121.69,
+    "total_dispute_amount": 700,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "California Burrito",
+    "protected_party_type": "restaurant",
+    "protected_amount": 506.57,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1023",
+    "order_id": "ord_1023",
+    "complaint_id": "cmp_5023",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.73,
+      "delivery_partner": 93.27,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Krispy Kreme Doughnuts) in 12 mins (SLA: 15m). Transit duration reached 36 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (36 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 308; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_208",
+        "party_name": "Krispy Kreme Doughnuts",
+        "original_amount": 450,
+        "fault_percentage": 4.73,
+        "reversal_amount": 21.29,
+        "net_retained": 428.71
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_308",
+        "party_name": "Delivery Partner 308",
+        "original_amount": 95,
+        "fault_percentage": 93.27,
+        "reversal_amount": 88.61,
+        "net_retained": 6.39
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 55,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 55
+      }
+    ],
+    "total_refund_to_customer": 109.9,
+    "total_dispute_amount": 600,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Krispy Kreme Doughnuts",
+    "protected_party_type": "restaurant",
+    "protected_amount": 428.71,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1024",
+    "order_id": "ord_1024",
+    "complaint_id": "cmp_5024",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.62,
+      "delivery_partner": 93.38,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Faasos Wraps) in 12 mins (SLA: 15m). Transit duration reached 40 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (40 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 309; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_209",
+        "party_name": "Faasos Wraps",
+        "original_amount": 410,
+        "fault_percentage": 4.62,
+        "reversal_amount": 18.94,
+        "net_retained": 391.06
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_309",
+        "party_name": "Delivery Partner 309",
+        "original_amount": 90,
+        "fault_percentage": 93.38,
+        "reversal_amount": 84.04,
+        "net_retained": 5.96
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 50,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 50
+      }
+    ],
+    "total_refund_to_customer": 102.98,
+    "total_dispute_amount": 550,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Faasos Wraps",
+    "protected_party_type": "restaurant",
+    "protected_amount": 391.06,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1025",
+    "order_id": "ord_1025",
+    "complaint_id": "cmp_5025",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.64,
+      "delivery_partner": 93.36,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Keventers Milkshakes) in 12 mins (SLA: 15m). Transit duration reached 39 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (39 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 310; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_210",
+        "party_name": "Keventers Milkshakes",
+        "original_amount": 360,
+        "fault_percentage": 4.64,
+        "reversal_amount": 16.7,
+        "net_retained": 343.3
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_310",
+        "party_name": "Delivery Partner 310",
+        "original_amount": 80,
+        "fault_percentage": 93.36,
+        "reversal_amount": 74.69,
+        "net_retained": 5.31
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 91.39,
+    "total_dispute_amount": 480,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Keventers Milkshakes",
+    "protected_party_type": "restaurant",
+    "protected_amount": 343.3,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1026",
+    "order_id": "ord_1026",
+    "complaint_id": "cmp_5026",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.44,
+      "delivery_partner": 93.56,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Chaayos Snacks) in 12 mins (SLA: 15m). Transit duration reached 50 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (50 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 311; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_211",
+        "party_name": "Chaayos Snacks",
+        "original_amount": 350,
+        "fault_percentage": 4.44,
+        "reversal_amount": 15.54,
+        "net_retained": 334.46
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_311",
+        "party_name": "Delivery Partner 311",
+        "original_amount": 80,
+        "fault_percentage": 93.56,
+        "reversal_amount": 74.85,
+        "net_retained": 5.15
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 90.39,
+    "total_dispute_amount": 470,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Chaayos Snacks",
+    "protected_party_type": "restaurant",
+    "protected_amount": 334.46,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1027",
+    "order_id": "ord_1027",
+    "complaint_id": "cmp_5027",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.53,
+      "delivery_partner": 93.47,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Wow! Momo) in 12 mins (SLA: 15m). Transit duration reached 44 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (44 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 312; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_212",
+        "party_name": "Wow! Momo",
+        "original_amount": 360,
+        "fault_percentage": 4.53,
+        "reversal_amount": 16.31,
+        "net_retained": 343.69
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_312",
+        "party_name": "Delivery Partner 312",
+        "original_amount": 80,
+        "fault_percentage": 93.47,
+        "reversal_amount": 74.78,
+        "net_retained": 5.22
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 91.09,
+    "total_dispute_amount": 480,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Wow! Momo",
+    "protected_party_type": "restaurant",
+    "protected_amount": 343.69,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1028",
+    "order_id": "ord_1028",
+    "complaint_id": "cmp_5028",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.67,
+      "delivery_partner": 93.33,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Starbucks Coffee) in 12 mins (SLA: 15m). Transit duration reached 38 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (38 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 313; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_213",
+        "party_name": "Starbucks Coffee",
+        "original_amount": 720,
+        "fault_percentage": 4.67,
+        "reversal_amount": 33.62,
+        "net_retained": 686.38
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_313",
+        "party_name": "Delivery Partner 313",
+        "original_amount": 135,
+        "fault_percentage": 93.33,
+        "reversal_amount": 126,
+        "net_retained": 9
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 85,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 85
+      }
+    ],
+    "total_refund_to_customer": 159.62,
+    "total_dispute_amount": 940,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Starbucks Coffee",
+    "protected_party_type": "restaurant",
+    "protected_amount": 686.38,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1029",
+    "order_id": "ord_1029",
+    "complaint_id": "cmp_5029",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.39,
+      "delivery_partner": 93.61,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Leon's Burgers) in 12 mins (SLA: 15m). Transit duration reached 55 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (55 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 314; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_214",
+        "party_name": "Leon's Burgers",
+        "original_amount": 420,
+        "fault_percentage": 4.39,
+        "reversal_amount": 18.44,
+        "net_retained": 401.56
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_314",
+        "party_name": "Delivery Partner 314",
+        "original_amount": 90,
+        "fault_percentage": 93.61,
+        "reversal_amount": 84.25,
+        "net_retained": 5.75
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 50,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 50
+      }
+    ],
+    "total_refund_to_customer": 102.69,
+    "total_dispute_amount": 560,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Leon's Burgers",
+    "protected_party_type": "restaurant",
+    "protected_amount": 401.56,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1030",
+    "order_id": "ord_1030",
+    "complaint_id": "cmp_5030",
+    "archetype": "clear_delivery_fault",
+    "fault_attribution": {
+      "restaurant": 4.57,
+      "delivery_partner": 93.43,
+      "platform": 0,
+      "customer": 2
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "rider_transit_delay",
+    "reasoning": "Objective telemetry proves food was handed over on-time by Merchant (Mani's Dum Biryani) in 12 mins (SLA: 15m). Transit duration reached 42 mins (SLA: 15m). Delay occurred during Delivery Partner transit.",
+    "justification_memo": "Dispute analysis establishes delay occurred in logistics transit (42 mins vs 15 min SLA). Route reversal applied to Delivery Partner account Delivery Partner 315; Merchant payment is protected.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_215",
+        "party_name": "Mani's Dum Biryani",
+        "original_amount": 520,
+        "fault_percentage": 4.57,
+        "reversal_amount": 23.76,
+        "net_retained": 496.24
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_315",
+        "party_name": "Delivery Partner 315",
+        "original_amount": 105,
+        "fault_percentage": 93.43,
+        "reversal_amount": 98.1,
+        "net_retained": 6.9
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 65,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 65
+      }
+    ],
+    "total_refund_to_customer": 121.86,
+    "total_dispute_amount": 690,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Mani's Dum Biryani",
+    "protected_party_type": "restaurant",
+    "protected_amount": 496.24,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1031",
+    "order_id": "ord_1031",
+    "complaint_id": "cmp_5031",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_301",
+        "party_name": "McDonald's",
+        "original_amount": 390,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 390
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_401",
+        "party_name": "Delivery Partner 401",
+        "original_amount": 85,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 85
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 45,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 45
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 520,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1032",
+    "order_id": "ord_1032",
+    "complaint_id": "cmp_5032",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_302",
+        "party_name": "KFC",
+        "original_amount": 410,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 410
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_402",
+        "party_name": "Delivery Partner 402",
+        "original_amount": 90,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 90
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 50,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 50
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 550,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1033",
+    "order_id": "ord_1033",
+    "complaint_id": "cmp_5033",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_303",
+        "party_name": "Haldiram's",
+        "original_amount": 330,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 330
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_403",
+        "party_name": "Delivery Partner 403",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 40
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 440,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1034",
+    "order_id": "ord_1034",
+    "complaint_id": "cmp_5034",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_304",
+        "party_name": "Subway",
+        "original_amount": 375,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 375
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_404",
+        "party_name": "Delivery Partner 404",
+        "original_amount": 80,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 80
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 45,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 45
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 500,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1035",
+    "order_id": "ord_1035",
+    "complaint_id": "cmp_5035",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_305",
+        "party_name": "Taco Bell",
+        "original_amount": 410,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 410
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_405",
+        "party_name": "Delivery Partner 405",
+        "original_amount": 90,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 90
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 50,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 50
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 550,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1036",
+    "order_id": "ord_1036",
+    "complaint_id": "cmp_5036",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_306",
+        "party_name": "Starbucks",
+        "original_amount": 285,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 285
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_406",
+        "party_name": "Delivery Partner 406",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 35,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 35
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 380,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1037",
+    "order_id": "ord_1037",
+    "complaint_id": "cmp_5037",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_307",
+        "party_name": "Baskin Robbins",
+        "original_amount": 315,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 315
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_407",
+        "party_name": "Delivery Partner 407",
+        "original_amount": 68,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 68
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 37,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 37
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 420,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1038",
+    "order_id": "ord_1038",
+    "complaint_id": "cmp_5038",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_308",
+        "party_name": "Chai Point",
+        "original_amount": 260,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 260
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_408",
+        "party_name": "Delivery Partner 408",
+        "original_amount": 58,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 58
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 32,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 32
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 350,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1039",
+    "order_id": "ord_1039",
+    "complaint_id": "cmp_5039",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_309",
+        "party_name": "Pizza Hut",
+        "original_amount": 315,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 315
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_409",
+        "party_name": "Delivery Partner 409",
+        "original_amount": 68,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 68
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 37,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 37
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 420,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1040",
+    "order_id": "ord_1040",
+    "complaint_id": "cmp_5040",
+    "archetype": "customer_remorse",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 0,
+      "customer": 100
+    },
+    "confidence": 94,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "buyer_remorse_cancellation",
+    "reasoning": "Order was fulfilled on-time with zero Merchant or Delivery Partner defects (Prep: 12m, Transit: 14m). Customer initiated cancellation after dispatch.",
+    "justification_memo": "Dispute declined per Section 4.2 of Marketplace Terms: on-time customized food orders are non-refundable upon preparation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_310",
+        "party_name": "Rolls Mania",
+        "original_amount": 240,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 240
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_410",
+        "party_name": "Delivery Partner 410",
+        "original_amount": 52,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 52
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 28,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 28
+      }
+    ],
+    "total_refund_to_customer": 0,
+    "total_dispute_amount": 320,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1041",
+    "order_id": "ord_1041",
+    "complaint_id": "cmp_5041",
+    "archetype": "ambiguous_shared_fault",
+    "fault_attribution": {
+      "restaurant": 49.85,
+      "delivery_partner": 40.15,
+      "platform": 10,
+      "customer": 0
+    },
+    "confidence": 53,
+    "status": "NEEDS_HUMAN_REVIEW",
+    "primary_cause": "shared_weather_traffic_delay",
+    "reasoning": "Both Merchant prep (22 mins vs 15 min SLA) and Delivery Partner transit (21 mins vs 15 min SLA) experienced concurrent delays with overlapping external factors. Conclusive single-party fault cannot be established with high confidence (53%). [Safety Gate: Confidence score below 60% threshold. Escalated to senior controller review.]",
+    "justification_memo": "Refund liability shared across Merchant and Delivery Partner with Platform goodwill subsidy; held for controller confirmation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_401",
+        "party_name": "Social Pub \u0026 Cafe",
+        "original_amount": 620,
+        "fault_percentage": 49.85,
+        "reversal_amount": 309.07,
+        "net_retained": 310.93
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_501",
+        "party_name": "Delivery Partner 501",
+        "original_amount": 125,
+        "fault_percentage": 40.15,
+        "reversal_amount": 50.19,
+        "net_retained": 74.81
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 75,
+        "fault_percentage": 10,
+        "reversal_amount": 7.5,
+        "net_retained": 67.5
+      }
+    ],
+    "total_refund_to_customer": 366.76,
+    "total_dispute_amount": 820,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1042",
+    "order_id": "ord_1042",
+    "complaint_id": "cmp_5042",
+    "archetype": "ambiguous_shared_fault",
+    "fault_attribution": {
+      "restaurant": 51.63,
+      "delivery_partner": 40.37,
+      "platform": 8,
+      "customer": 0
+    },
+    "confidence": 53,
+    "status": "NEEDS_HUMAN_REVIEW",
+    "primary_cause": "conflicting_telemetry_gap",
+    "reasoning": "Machine telemetry exhibits conflicting signals: Telemetry conflict: Merchant POS logged order ready at 19:22, but Rider app recorded handover scan at 19:34. 11-minute GPS transponder signal gap detected in transit corridor.. Handover timestamp and GPS telemetry mismatch prevents conclusive automated fault attribution (53% confidence). Escalated for controller sign-off. [Safety Gate: Confidence score below 60% threshold. Escalated to senior controller review.]",
+    "justification_memo": "Case held under Ambiguous Evidence policy due to sensor/timestamp conflicts between merchant POS and rider GPS.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_402",
+        "party_name": "Copper Chimney",
+        "original_amount": 405,
+        "fault_percentage": 51.63,
+        "reversal_amount": 209.1,
+        "net_retained": 195.9
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_502",
+        "party_name": "Delivery Partner 502",
+        "original_amount": 85,
+        "fault_percentage": 40.37,
+        "reversal_amount": 34.31,
+        "net_retained": 50.69
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 50,
+        "fault_percentage": 8,
+        "reversal_amount": 4,
+        "net_retained": 46
+      }
+    ],
+    "total_refund_to_customer": 247.41,
+    "total_dispute_amount": 540,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1043",
+    "order_id": "ord_1043",
+    "complaint_id": "cmp_5043",
+    "archetype": "ambiguous_shared_fault",
+    "fault_attribution": {
+      "restaurant": 44.82,
+      "delivery_partner": 44.18,
+      "platform": 11,
+      "customer": 0
+    },
+    "confidence": 53,
+    "status": "NEEDS_HUMAN_REVIEW",
+    "primary_cause": "shared_weather_traffic_delay",
+    "reasoning": "Both Merchant prep (23 mins vs 15 min SLA) and Delivery Partner transit (24 mins vs 15 min SLA) experienced concurrent delays with overlapping external factors. Conclusive single-party fault cannot be established with high confidence (53%). [Safety Gate: Confidence score below 60% threshold. Escalated to senior controller review.]",
+    "justification_memo": "Refund liability shared across Merchant and Delivery Partner with Platform goodwill subsidy; held for controller confirmation.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_403",
+        "party_name": "Smoke House Deli",
+        "original_amount": 570,
+        "fault_percentage": 44.82,
+        "reversal_amount": 255.47,
+        "net_retained": 314.53
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_503",
+        "party_name": "Delivery Partner 503",
+        "original_amount": 115,
+        "fault_percentage": 44.18,
+        "reversal_amount": 50.81,
+        "net_retained": 64.19
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 75,
+        "fault_percentage": 11,
+        "reversal_amount": 8.25,
+        "net_retained": 66.75
+      }
+    ],
+    "total_refund_to_customer": 314.53,
+    "total_dispute_amount": 760,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1044",
+    "order_id": "ord_1044",
+    "complaint_id": "cmp_5044",
+    "archetype": "ambiguous_shared_fault",
+    "fault_attribution": {
+      "restaurant": 56.25,
+      "delivery_partner": 34.75,
+      "platform": 9,
+      "customer": 0
+    },
+    "confidence": 53,
+    "status": "NEEDS_HUMAN_REVIEW",
+    "primary_cause": "conflicting_telemetry_gap",
+    "reasoning": "Machine telemetry exhibits conflicting signals: Discrepancy between automated kitchen dispatch sensor and rider pickup scan (8-minute timestamp gap). Kitchen heat-lamp logs conflict with customer cold food claim.. Handover timestamp and GPS telemetry mismatch prevents conclusive automated fault attribution (53% confidence). Escalated for controller sign-off. [Safety Gate: Confidence score below 60% threshold. Escalated to senior controller review.]",
+    "justification_memo": "Case held under Ambiguous Evidence policy due to sensor/timestamp conflicts between merchant POS and rider GPS.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_404",
+        "party_name": "Barbeque Nation Express",
+        "original_amount": 525,
+        "fault_percentage": 56.25,
+        "reversal_amount": 295.31,
+        "net_retained": 229.69
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_504",
+        "party_name": "Delivery Partner 504",
+        "original_amount": 110,
+        "fault_percentage": 34.75,
+        "reversal_amount": 38.22,
+        "net_retained": 71.78
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 65,
+        "fault_percentage": 9,
+        "reversal_amount": 5.85,
+        "net_retained": 59.15
+      }
+    ],
+    "total_refund_to_customer": 339.38,
+    "total_dispute_amount": 700,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1045",
+    "order_id": "ord_1045",
+    "complaint_id": "cmp_5045",
+    "archetype": "ambiguous_shared_fault",
+    "fault_attribution": {
+      "restaurant": 41.71,
+      "delivery_partner": 49.29,
+      "platform": 9,
+      "customer": 0
+    },
+    "confidence": 53,
+    "status": "NEEDS_HUMAN_REVIEW",
+    "primary_cause": "conflicting_telemetry_gap",
+    "reasoning": "Machine telemetry exhibits conflicting signals: Combined slight merchant prep delay (21m vs 15m) and transit congestion. GPS geofence shows rider reached gate 7m before marked delivery; proximity ping log mismatch.. Handover timestamp and GPS telemetry mismatch prevents conclusive automated fault attribution (53% confidence). Escalated for controller sign-off. [Safety Gate: Confidence score below 60% threshold. Escalated to senior controller review.]",
+    "justification_memo": "Case held under Ambiguous Evidence policy due to sensor/timestamp conflicts between merchant POS and rider GPS.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_405",
+        "party_name": "Chili's Grill \u0026 Bar",
+        "original_amount": 535,
+        "fault_percentage": 41.71,
+        "reversal_amount": 223.15,
+        "net_retained": 311.85
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_505",
+        "party_name": "Delivery Partner 505",
+        "original_amount": 110,
+        "fault_percentage": 49.29,
+        "reversal_amount": 54.22,
+        "net_retained": 55.78
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 65,
+        "fault_percentage": 9,
+        "reversal_amount": 5.85,
+        "net_retained": 59.15
+      }
+    ],
+    "total_refund_to_customer": 283.22,
+    "total_dispute_amount": 710,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1046",
+    "order_id": "ord_1046",
+    "complaint_id": "cmp_5046",
+    "archetype": "repeat_offender_fraud",
+    "fault_attribution": {
+      "restaurant": 7.15,
+      "delivery_partner": 5.85,
+      "platform": 0,
+      "customer": 87
+    },
+    "confidence": 54,
+    "status": "FRAUD_SUSPECT_REVIEW",
+    "primary_cause": "suspected_fraud_repeat_offender",
+    "reasoning": "Customer has filed 6 disputes in past 30 days (abuse watch threshold: ≥4). Delivery telemetry verifies on-time fulfillment in 18 mins. Held for manual policy verification. [Safety Gate: Customer has filed \u003e= 4 refund claims in the past 30 days. Flagged for fraud investigation gate.]",
+    "justification_memo": "Case placed on hold and escalated to Revenue Adjuster due to high historical claim frequency (6 disputes in 30 days).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_501",
+        "party_name": "Paradise Biryani",
+        "original_amount": 590,
+        "fault_percentage": 7.15,
+        "reversal_amount": 42.19,
+        "net_retained": 547.81
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_601",
+        "party_name": "Delivery Partner 601",
+        "original_amount": 120,
+        "fault_percentage": 5.85,
+        "reversal_amount": 7.02,
+        "net_retained": 112.98
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 49.21,
+    "total_dispute_amount": 780,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1047",
+    "order_id": "ord_1047",
+    "complaint_id": "cmp_5047",
+    "archetype": "repeat_offender_fraud",
+    "fault_attribution": {
+      "restaurant": 8.53,
+      "delivery_partner": 6.97,
+      "platform": 0,
+      "customer": 84.5
+    },
+    "confidence": 54,
+    "status": "FRAUD_SUSPECT_REVIEW",
+    "primary_cause": "suspected_fraud_repeat_offender",
+    "reasoning": "Customer has filed 5 disputes in past 30 days (abuse watch threshold: ≥4). Delivery telemetry verifies on-time fulfillment in 18 mins. Held for manual policy verification. [Safety Gate: Customer has filed \u003e= 4 refund claims in the past 30 days. Flagged for fraud investigation gate.]",
+    "justification_memo": "Case placed on hold and escalated to Revenue Adjuster due to high historical claim frequency (5 disputes in 30 days).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_502",
+        "party_name": "McDonald's",
+        "original_amount": 480,
+        "fault_percentage": 8.53,
+        "reversal_amount": 40.94,
+        "net_retained": 439.06
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_602",
+        "party_name": "Delivery Partner 602",
+        "original_amount": 100,
+        "fault_percentage": 6.97,
+        "reversal_amount": 6.97,
+        "net_retained": 93.03
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      }
+    ],
+    "total_refund_to_customer": 47.91,
+    "total_dispute_amount": 640,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1048",
+    "order_id": "ord_1048",
+    "complaint_id": "cmp_5048",
+    "archetype": "repeat_offender_fraud",
+    "fault_attribution": {
+      "restaurant": 9.9,
+      "delivery_partner": 8.1,
+      "platform": 0,
+      "customer": 82
+    },
+    "confidence": 52,
+    "status": "FRAUD_SUSPECT_REVIEW",
+    "primary_cause": "suspected_fraud_repeat_offender",
+    "reasoning": "Customer has filed 4 disputes in past 30 days (abuse watch threshold: ≥4). Delivery telemetry verifies on-time fulfillment in 18 mins. Held for manual policy verification. [Safety Gate: Customer has filed \u003e= 4 refund claims in the past 30 days. Flagged for fraud investigation gate.]",
+    "justification_memo": "Case placed on hold and escalated to Revenue Adjuster due to high historical claim frequency (4 disputes in 30 days).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_503",
+        "party_name": "KFC",
+        "original_amount": 600,
+        "fault_percentage": 9.9,
+        "reversal_amount": 59.4,
+        "net_retained": 540.6
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_603",
+        "party_name": "Delivery Partner 603",
+        "original_amount": 120,
+        "fault_percentage": 8.1,
+        "reversal_amount": 9.72,
+        "net_retained": 110.28
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 70,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 70
+      }
+    ],
+    "total_refund_to_customer": 69.12,
+    "total_dispute_amount": 790,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1049",
+    "order_id": "ord_1049",
+    "complaint_id": "cmp_5049",
+    "archetype": "repeat_offender_fraud",
+    "fault_attribution": {
+      "restaurant": 5.78,
+      "delivery_partner": 4.72,
+      "platform": 0,
+      "customer": 89.5
+    },
+    "confidence": 54,
+    "status": "FRAUD_SUSPECT_REVIEW",
+    "primary_cause": "suspected_fraud_repeat_offender",
+    "reasoning": "Customer has filed 7 disputes in past 30 days (abuse watch threshold: ≥4). Delivery telemetry verifies on-time fulfillment in 18 mins. Held for manual policy verification. [Safety Gate: Customer has filed \u003e= 4 refund claims in the past 30 days. Flagged for fraud investigation gate.]",
+    "justification_memo": "Case placed on hold and escalated to Revenue Adjuster due to high historical claim frequency (7 disputes in 30 days).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_504",
+        "party_name": "Domino's Pizza",
+        "original_amount": 750,
+        "fault_percentage": 5.78,
+        "reversal_amount": 43.35,
+        "net_retained": 706.65
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_604",
+        "party_name": "Delivery Partner 604",
+        "original_amount": 140,
+        "fault_percentage": 4.72,
+        "reversal_amount": 6.61,
+        "net_retained": 133.39
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 90,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 90
+      }
+    ],
+    "total_refund_to_customer": 49.96,
+    "total_dispute_amount": 980,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1050",
+    "order_id": "ord_1050",
+    "complaint_id": "cmp_5050",
+    "archetype": "repeat_offender_fraud",
+    "fault_attribution": {
+      "restaurant": 8.53,
+      "delivery_partner": 6.97,
+      "platform": 0,
+      "customer": 84.5
+    },
+    "confidence": 54,
+    "status": "FRAUD_SUSPECT_REVIEW",
+    "primary_cause": "suspected_fraud_repeat_offender",
+    "reasoning": "Customer has filed 5 disputes in past 30 days (abuse watch threshold: ≥4). Delivery telemetry verifies on-time fulfillment in 18 mins. Held for manual policy verification. [Safety Gate: Customer has filed \u003e= 4 refund claims in the past 30 days. Flagged for fraud investigation gate.]",
+    "justification_memo": "Case placed on hold and escalated to Revenue Adjuster due to high historical claim frequency (5 disputes in 30 days).",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_505",
+        "party_name": "Subway",
+        "original_amount": 500,
+        "fault_percentage": 8.53,
+        "reversal_amount": 42.65,
+        "net_retained": 457.35
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_605",
+        "party_name": "Delivery Partner 605",
+        "original_amount": 105,
+        "fault_percentage": 6.97,
+        "reversal_amount": 7.32,
+        "net_retained": 97.68
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 65,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 65
+      }
+    ],
+    "total_refund_to_customer": 49.97,
+    "total_dispute_amount": 670,
+    "is_innocent_party_protected": false,
+    "protected_party_name": "",
+    "protected_party_type": "",
+    "protected_amount": 0,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1051",
+    "order_id": "ord_1051",
+    "complaint_id": "cmp_5051",
+    "archetype": "platform_dispatch_error",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 100,
+      "customer": 0
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "platform_dispatch_error",
+    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
+    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_601",
+        "party_name": "Punjab Grill",
+        "original_amount": 470,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 470
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_701",
+        "party_name": "Delivery Partner 701",
+        "original_amount": 95,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 95
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 55,
+        "fault_percentage": 100,
+        "reversal_amount": 55,
+        "net_retained": 0
+      }
+    ],
+    "total_refund_to_customer": 55,
+    "total_dispute_amount": 620,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Punjab Grill",
+    "protected_party_type": "restaurant",
+    "protected_amount": 470,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1052",
+    "order_id": "ord_1052",
+    "complaint_id": "cmp_5052",
+    "archetype": "platform_dispatch_error",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 100,
+      "customer": 0
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "platform_dispatch_error",
+    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
+    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_602",
+        "party_name": "Truffles Burgers",
+        "original_amount": 530,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 530
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_702",
+        "party_name": "Delivery Partner 702",
+        "original_amount": 105,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 105
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 65,
+        "fault_percentage": 100,
+        "reversal_amount": 65,
+        "net_retained": 0
+      }
+    ],
+    "total_refund_to_customer": 65,
+    "total_dispute_amount": 700,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Truffles Burgers",
+    "protected_party_type": "restaurant",
+    "protected_amount": 530,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1053",
+    "order_id": "ord_1053",
+    "complaint_id": "cmp_5053",
+    "archetype": "platform_dispatch_error",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 100,
+      "customer": 0
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "platform_dispatch_error",
+    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
+    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_603",
+        "party_name": "Behrouz Biryani",
+        "original_amount": 350,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 350
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_703",
+        "party_name": "Delivery Partner 703",
+        "original_amount": 80,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 80
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 40,
+        "fault_percentage": 100,
+        "reversal_amount": 40,
+        "net_retained": 0
+      }
+    ],
+    "total_refund_to_customer": 40,
+    "total_dispute_amount": 470,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Behrouz Biryani",
+    "protected_party_type": "restaurant",
+    "protected_amount": 350,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1054",
+    "order_id": "ord_1054",
+    "complaint_id": "cmp_5054",
+    "archetype": "platform_dispatch_error",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 100,
+      "customer": 0
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "platform_dispatch_error",
+    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
+    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_604",
+        "party_name": "Wow! Momo",
+        "original_amount": 270,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 270
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_704",
+        "party_name": "Delivery Partner 704",
+        "original_amount": 60,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 60
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 30,
+        "fault_percentage": 100,
+        "reversal_amount": 30,
+        "net_retained": 0
+      }
+    ],
+    "total_refund_to_customer": 30,
+    "total_dispute_amount": 360,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Wow! Momo",
+    "protected_party_type": "restaurant",
+    "protected_amount": 270,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  },
+  {
+    "case_id": "case_ord_1055",
+    "order_id": "ord_1055",
+    "complaint_id": "cmp_5055",
+    "archetype": "platform_dispatch_error",
+    "fault_attribution": {
+      "restaurant": 0,
+      "delivery_partner": 0,
+      "platform": 100,
+      "customer": 0
+    },
+    "confidence": 96,
+    "status": "AUTO_RESOLVED",
+    "primary_cause": "platform_dispatch_error",
+    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
+    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
+    "reversals": [
+      {
+        "party": "restaurant",
+        "party_id": "rest_605",
+        "party_name": "Subway",
+        "original_amount": 470,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 470
+      },
+      {
+        "party": "delivery_partner",
+        "party_id": "dp_705",
+        "party_name": "Delivery Partner 705",
+        "original_amount": 95,
+        "fault_percentage": 0,
+        "reversal_amount": 0,
+        "net_retained": 95
+      },
+      {
+        "party": "platform",
+        "party_id": "swiggy_platform",
+        "party_name": "Razorpay Marketplace Platform",
+        "original_amount": 55,
+        "fault_percentage": 100,
+        "reversal_amount": 55,
+        "net_retained": 0
+      }
+    ],
+    "total_refund_to_customer": 55,
+    "total_dispute_amount": 620,
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Subway",
+    "protected_party_type": "restaurant",
+    "protected_amount": 470,
+    "evaluated_at": "2026-08-29T02:57:21Z"
+  }
+]

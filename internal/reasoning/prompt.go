@@ -20,8 +20,9 @@ CRITICAL INVESTIGATION RULES:
 3. If kitchen prep was fast (within SLA) and transit was excessively delayed or transit spillage occurred, fault belongs primarily to the delivery partner. The restaurant must NOT be penalized.
 4. If customer cancelled after food was prepared on-time with zero defects, fault is 100% customer (no merchant/rider chargeback).
 5. If platform dispatch failed to assign a rider on-time, platform absorbs 100% of the reversal.
-6. The four fault percentages MUST sum to 100.
-7. Return ONLY a valid JSON object matching the requested schema. No markdown backticks, no preamble.`
+6. AMBIGUOUS CASES & TELEMETRY CONFLICTS: When evidence is conflicting, incomplete, exhibits telemetry gaps/timestamp disagreements, or both kitchen prep and rider transit suffer concurrent moderate delays without a clear single culprit, allocate fault proportionally across responsible parties and set confidence BELOW 60% (e.g., 45-55) to route to human controller review.
+7. The four fault percentages MUST sum to 100.
+8. Return ONLY a valid JSON object matching the requested schema. No markdown backticks, no preamble.`
 
 type LLMEvaluationOutput struct {
 	FaultAttribution struct {

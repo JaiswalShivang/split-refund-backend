@@ -114,8 +114,10 @@ func main() {
 	}
 
 	dataDir := "data"
+	frontendDataDir := filepath.Join("..", "frontend", "app", "data")
 	if _, err := os.Stat("backend"); err == nil {
 		dataDir = filepath.Join("backend", "data")
+		frontendDataDir = filepath.Join("frontend", "app", "data")
 	}
 	if err := os.MkdirAll(dataDir, 0755); err != nil {
 		fmt.Printf("Failed to create dir: %v\n", err)
@@ -126,6 +128,10 @@ func main() {
 	writeJSON(filepath.Join(dataDir, "complaints.json"), complaints)
 	writeJSON(filepath.Join(dataDir, "delivery_events.json"), deliveryEvents)
 	writeJSON(filepath.Join(dataDir, "assembled_cases.json"), assembledCases)
+
+	if _, err := os.Stat(frontendDataDir); err == nil {
+		writeJSON(filepath.Join(frontendDataDir, "seed_cases.json"), assembledCases)
+	}
 
 	fmt.Printf("Successfully generated %d curated seed cases across 6 archetypes in %s!\n", len(cases), dataDir)
 }
@@ -619,47 +625,53 @@ func buildAllCases() []SeedCaseDef {
 		complaint        string
 		prepTime         int
 		transitTime      int
+		delayFlag        string
 		notes            string
 	}{
 		{
 			restName: "Social Pub & Cafe", restID: "rest_401",
 			items: []models.OrderItem{{Name: "Butter Chicken Bao", Quantity: 2, Price: 280}, {Name: "Death Wings", Quantity: 1, Price: 260}},
 			total: 820, restAmt: 620, dpAmt: 125, platAmt: 75,
-			complaint: "Order was delayed by over 45 minutes and arrived lukewarm during evening thunderstorm.",
-			prepTime: 28, transitTime: 32,
-			notes: "Moderate kitchen delay (28m vs 15m) combined with traffic/rain transit delay (32m vs 15m).",
+			complaint: "Order was delayed by over 45 minutes and arrived lukewarm during evening rush hour.",
+			prepTime: 22, transitTime: 21,
+			delayFlag: "concurrent_delay",
+			notes: "Concurrent moderate SLA overrun: kitchen prep 22m (SLA: 15m) and rider transit 21m (SLA: 15m). Neither party's overrun individually accounts for total delay breach.",
 		},
 		{
 			restName: "Copper Chimney", restID: "rest_402",
 			items: []models.OrderItem{{Name: "Paneer Masala", Quantity: 1, Price: 380}, {Name: "Roomali Roti (4 pcs)", Quantity: 1, Price: 160}},
 			total: 540, restAmt: 405, dpAmt: 85, platAmt: 50,
-			complaint: "Food took nearly an hour and gravies were leaking slightly around edges.",
-			prepTime: 26, transitTime: 29,
-			notes: "Both prep and transit exceeded baseline SLA by ~12-14 mins each. Packaging seal weak.",
+			complaint: "Waited nearly 50 minutes. Driver claimed restaurant delayed, restaurant claimed driver was late to collect.",
+			prepTime: 24, transitTime: 22,
+			delayFlag: "telemetry_gap_conflict",
+			notes: "Telemetry conflict: Merchant POS logged order ready at 19:22, but Rider app recorded handover scan at 19:34. 11-minute GPS transponder signal gap detected in transit corridor.",
 		},
 		{
 			restName: "Smoke House Deli", restID: "rest_403",
 			items: []models.OrderItem{{Name: "Peri Peri Chicken Pizza", Quantity: 1, Price: 520}, {Name: "Iced Tea", Quantity: 2, Price: 120}},
 			total: 760, restAmt: 570, dpAmt: 115, platAmt: 75,
-			complaint: "Took 55 mins total. Pizza was warm but crust was soggy from prolonged steam.",
-			prepTime: 27, transitTime: 28,
-			notes: "Even delay distribution across merchant prep and logistics transit.",
+			complaint: "Severe delay over 45 minutes; packaging was soaked and food was cold during rainstorm.",
+			prepTime: 23, transitTime: 24,
+			delayFlag: "weather_traffic_external",
+			notes: "Severe flash thunderstorm and arterial waterlogging alert logged during delivery window. Kitchen power flicker (8m) overlapping rider rerouting detour (9m). Unclear if delay was avoidable.",
 		},
 		{
 			restName: "Barbeque Nation Express", restID: "rest_404",
 			items: []models.OrderItem{{Name: "Cajun Spiced Potatoes", Quantity: 2, Price: 180}, {Name: "Chicken Kebab Box", Quantity: 1, Price: 340}},
 			total: 700, restAmt: 525, dpAmt: 110, platAmt: 65,
-			complaint: "Overall delay ruined party timing. Arrived 40 minutes past promised slot.",
-			prepTime: 29, transitTime: 31,
-			notes: "Peak rush congestion at both kitchen and city traffic junction.",
+			complaint: "Food was stone cold upon arrival despite driver claiming swift delivery from restaurant.",
+			prepTime: 25, transitTime: 21,
+			delayFlag: "telemetry_gap_conflict",
+			notes: "Discrepancy between automated kitchen dispatch sensor and rider pickup scan (8-minute timestamp gap). Kitchen heat-lamp logs conflict with customer cold food claim.",
 		},
 		{
 			restName: "Chili's Grill & Bar", restID: "rest_405",
 			items: []models.OrderItem{{Name: "Classic Bacon Burger", Quantity: 1, Price: 450}, {Name: "Texas Cheese Poppers", Quantity: 1, Price: 260}},
 			total: 710, restAmt: 535, dpAmt: 110, platAmt: 65,
-			complaint: "Late delivery and burger box was bent in half.",
-			prepTime: 25, transitTime: 30,
-			notes: "Combined slight merchant prep delay and handling transit strain.",
+			complaint: "Late delivery and burger box was bent in half; dispute over when driver arrived at gate.",
+			prepTime: 21, transitTime: 23,
+			delayFlag: "telemetry_gap_conflict",
+			notes: "Combined slight merchant prep delay (21m vs 15m) and transit congestion. GPS geofence shows rider reached gate 7m before marked delivery; proximity ping log mismatch.",
 		},
 	}
 
@@ -687,7 +699,7 @@ func buildAllCases() []SeedCaseDef {
 			ExpectedPrep:   15,
 			TransitTime:    item.transitTime,
 			ExpectedTrans:  15,
-			DelayFlag:      "weather_traffic_external",
+			DelayFlag:      item.delayFlag,
 			TelemetryNotes: item.notes,
 			DeliveryStatus: "delivered_late",
 		})

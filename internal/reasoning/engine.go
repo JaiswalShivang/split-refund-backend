@@ -177,7 +177,7 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 	}
 
 	// 4. Delivery Partner Transit Delay (Clear logistics fault)
-	if c.DeliveryEvent.DelaySourceFlag == "rider_transit_delay" || c.Archetype == "clear_delivery_fault" || c.DeliveryEvent.TransitTimeMinutes >= 35 {
+	if (c.DeliveryEvent.DelaySourceFlag == "rider_transit_delay" || c.Archetype == "clear_delivery_fault" || (c.DeliveryEvent.TransitTimeMinutes >= 35 && prepOverrun <= 5)) && c.Archetype != "ambiguous_shared_fault" && c.DeliveryEvent.DelaySourceFlag != "weather_traffic_external" && c.DeliveryEvent.DelaySourceFlag != "telemetry_gap_conflict" {
 		ratio := transOverrun / (transOverrun + max(1.0, prepOverrun*0.5))
 		dpFault := calc.Round2(78.0 + ratio*16.0)
 		if dpFault > 96.0 {
@@ -208,7 +208,7 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 	}
 
 	// 5. Merchant Kitchen Preparation Delay (Clear kitchen bottleneck)
-	if c.DeliveryEvent.DelaySourceFlag == "restaurant_prep_delay" || c.Archetype == "clear_restaurant_fault" || c.DeliveryEvent.KitchenPrepTimeMinutes >= 30 {
+	if (c.DeliveryEvent.DelaySourceFlag == "restaurant_prep_delay" || c.Archetype == "clear_restaurant_fault" || (c.DeliveryEvent.KitchenPrepTimeMinutes >= 30 && transOverrun <= 5)) && c.Archetype != "ambiguous_shared_fault" && c.DeliveryEvent.DelaySourceFlag != "weather_traffic_external" && c.DeliveryEvent.DelaySourceFlag != "telemetry_gap_conflict" {
 		ratio := prepOverrun / (prepOverrun + max(1.0, transOverrun*0.5))
 		restFault := calc.Round2(76.0 + ratio*18.0)
 		if restFault > 95.0 {
@@ -238,13 +238,25 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 		}
 	}
 
-	// 6. Ambiguous / Shared Fault (Concurrent multi-factor weather/traffic delays)
+	// 6. Ambiguous / Shared Fault (Concurrent multi-factor weather/traffic delays or telemetry gaps)
 	totalDelay := max(1.0, prepOverrun+transOverrun)
 	prepRatio := prepOverrun / totalDelay
 	restFault := calc.Round2(prepRatio*74.0 + 10.0)
 	platShare := calc.Round2(8.0 + float64(c.DeliveryEvent.KitchenPrepTimeMinutes%4))
 	dpFault := calc.Round2(100.0 - restFault - platShare)
-	conf := 50 + int((1.0-math.Abs(prepRatio-0.5))*12.0)
+
+	// Legitimate low confidence (< 60%) to route to senior controller review
+	conf := 48 + int((1.0-math.Abs(prepRatio-0.5))*6.0)
+
+	primaryCause := "shared_weather_traffic_delay"
+	reasoning := fmt.Sprintf("Both Merchant prep (%d mins vs %d min SLA) and Delivery Partner transit (%d mins vs %d min SLA) experienced concurrent delays with overlapping external factors. Conclusive single-party fault cannot be established with high confidence (%d%%).", c.DeliveryEvent.KitchenPrepTimeMinutes, c.DeliveryEvent.ExpectedPrepTimeMinutes, c.DeliveryEvent.TransitTimeMinutes, c.DeliveryEvent.ExpectedTransitTimeMinutes, conf)
+	memo := "Refund liability shared across Merchant and Delivery Partner with Platform goodwill subsidy; held for controller confirmation."
+
+	if c.DeliveryEvent.DelaySourceFlag == "telemetry_gap_conflict" || strings.Contains(strings.ToLower(c.DeliveryEvent.TelemetryNotes), "gps") || strings.Contains(strings.ToLower(c.DeliveryEvent.TelemetryNotes), "discrepancy") {
+		primaryCause = "conflicting_telemetry_gap"
+		reasoning = fmt.Sprintf("Machine telemetry exhibits conflicting signals: %s. Handover timestamp and GPS telemetry mismatch prevents conclusive automated fault attribution (%d%% confidence). Escalated for controller sign-off.", c.DeliveryEvent.TelemetryNotes, conf)
+		memo = "Case held under Ambiguous Evidence policy due to sensor/timestamp conflicts between merchant POS and rider GPS."
+	}
 
 	return LLMEvaluationOutput{
 		FaultAttribution: struct {
@@ -259,9 +271,9 @@ func (e *Engine) HeuristicEvaluate(c models.AssembledCase) LLMEvaluationOutput {
 			Customer:        0.0,
 		},
 		Confidence:         conf,
-		PrimaryCause:       "shared_weather_traffic_delay",
-		Reasoning:          fmt.Sprintf("Both Merchant prep (%d mins) and Delivery Partner transit (%d mins) had concurrent moderate delays under adverse conditions. Shared liability recommended.", c.DeliveryEvent.KitchenPrepTimeMinutes, c.DeliveryEvent.TransitTimeMinutes),
-		JustificationMemo:  "Refund liability shared between Merchant and Delivery Partner with Platform goodwill support.",
+		PrimaryCause:       primaryCause,
+		Reasoning:          reasoning,
+		JustificationMemo:  memo,
 		RepeatOffenderFlag: false,
 	}
 }
