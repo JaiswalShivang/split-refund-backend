@@ -1,6 +1,7 @@
 package repository_test
 
 import (
+	"os"
 	"path/filepath"
 	"testing"
 
@@ -8,8 +9,21 @@ import (
 	"github.com/jaiswalshivang/split-refund/backend/internal/repository"
 )
 
+func setupTestDir(t *testing.T) string {
+	srcDir := filepath.Join("..", "..", "data")
+	tempDir := t.TempDir()
+	files := []string{"assembled_cases.json", "orders.json", "complaints.json", "delivery_events.json"}
+	for _, f := range files {
+		data, err := os.ReadFile(filepath.Join(srcDir, f))
+		if err == nil {
+			_ = os.WriteFile(filepath.Join(tempDir, f), data, 0644)
+		}
+	}
+	return tempDir
+}
+
 func TestStore_LoadAndOperations(t *testing.T) {
-	dataDir := filepath.Join("..", "..", "data")
+	dataDir := setupTestDir(t)
 	store, err := repository.NewStore(dataDir)
 	if err != nil {
 		t.Fatalf("Failed to initialize store: %v", err)

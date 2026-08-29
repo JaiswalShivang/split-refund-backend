@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"net/http"
 	"net/http/httptest"
+	"os"
 	"path/filepath"
 	"testing"
 
@@ -15,8 +16,17 @@ import (
 )
 
 func setupTestServer(t *testing.T) http.Handler {
-	dataDir := filepath.Join("..", "..", "data")
-	store, err := repository.NewStore(dataDir)
+	srcDir := filepath.Join("..", "..", "data")
+	tempDir := t.TempDir()
+	files := []string{"assembled_cases.json", "orders.json", "complaints.json", "delivery_events.json", "audit_log.json"}
+	for _, f := range files {
+		data, err := os.ReadFile(filepath.Join(srcDir, f))
+		if err == nil {
+			_ = os.WriteFile(filepath.Join(tempDir, f), data, 0644)
+		}
+	}
+
+	store, err := repository.NewStore(tempDir)
 	if err != nil {
 		t.Fatalf("Failed to create store: %v", err)
 	}

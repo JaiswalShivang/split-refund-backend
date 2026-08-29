@@ -5,13 +5,13 @@
     "complaint_id": "cmp_5001",
     "archetype": "clear_restaurant_fault",
     "fault_attribution": {
-      "restaurant": 50,
-      "delivery_partner": 50,
+      "restaurant": 93.47,
+      "delivery_partner": 4.53,
       "platform": 0,
-      "customer": 0
+      "customer": 2
     },
     "confidence": 93,
-    "status": "MANUALLY_OVERRIDDEN",
+    "status": "AUTO_RESOLVED",
     "primary_cause": "restaurant_prep_delay",
     "reasoning": "Merchant prep time (48 mins) exceeded standard SLA (15 mins) by 33 mins. Delivery Partner waited at outlet and completed transit in 12 mins.",
     "justification_memo": "Deduction of refund applied to Merchant account Paradise Biryani Hub due to verified Merchant preparation bottleneck (48 mins vs 15 min SLA).",
@@ -21,18 +21,18 @@
         "party_id": "rest_101",
         "party_name": "Paradise Biryani Hub",
         "original_amount": 650,
-        "fault_percentage": 50,
-        "reversal_amount": 325,
-        "net_retained": 325
+        "fault_percentage": 93.47,
+        "reversal_amount": 607.55,
+        "net_retained": 42.45
       },
       {
         "party": "delivery_partner",
         "party_id": "dp_201",
         "party_name": "Rider 201",
         "original_amount": 120,
-        "fault_percentage": 50,
-        "reversal_amount": 60,
-        "net_retained": 60
+        "fault_percentage": 4.53,
+        "reversal_amount": 5.44,
+        "net_retained": 114.56
       },
       {
         "party": "platform",
@@ -44,25 +44,13 @@
         "net_retained": 80
       }
     ],
-    "total_refund_to_customer": 385,
+    "total_refund_to_customer": 612.99,
     "total_dispute_amount": 850,
-    "is_innocent_party_protected": false,
-    "protected_party_name": "",
-    "protected_party_type": "",
-    "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z",
-    "human_override": {
-      "overridden_by": "Senior Controller Jaiswal",
-      "overridden_at": "2026-08-29T03:20:04Z",
-      "fault_attribution": {
-        "restaurant": 50,
-        "delivery_partner": 50,
-        "platform": 0,
-        "customer": 0
-      },
-      "reviewer_notes": "Shared adjustment approved.",
-      "approved_status": "MANUALLY_OVERRIDDEN"
-    }
+    "is_innocent_party_protected": true,
+    "protected_party_name": "Rider 201",
+    "protected_party_type": "delivery_partner",
+    "protected_amount": 114.56,
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1002",
@@ -115,7 +103,7 @@
     "protected_party_name": "Rider 202",
     "protected_party_type": "delivery_partner",
     "protected_amount": 104.77,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1003",
@@ -168,7 +156,7 @@
     "protected_party_name": "Rider 203",
     "protected_party_type": "delivery_partner",
     "protected_amount": 114.43,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1004",
@@ -221,7 +209,7 @@
     "protected_party_name": "Rider 204",
     "protected_party_type": "delivery_partner",
     "protected_amount": 66.63,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1005",
@@ -274,7 +262,7 @@
     "protected_party_name": "Rider 205",
     "protected_party_type": "delivery_partner",
     "protected_amount": 105.08,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1006",
@@ -327,7 +315,7 @@
     "protected_party_name": "Rider 206",
     "protected_party_type": "delivery_partner",
     "protected_amount": 85.63,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1007",
@@ -380,7 +368,7 @@
     "protected_party_name": "Rider 207",
     "protected_party_type": "delivery_partner",
     "protected_amount": 104.84,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1008",
@@ -433,7 +421,7 @@
     "protected_party_name": "Rider 208",
     "protected_party_type": "delivery_partner",
     "protected_amount": 95,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1009",
@@ -486,7 +474,7 @@
     "protected_party_name": "Rider 209",
     "protected_party_type": "delivery_partner",
     "protected_amount": 104.98,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1010",
@@ -539,7 +527,7 @@
     "protected_party_name": "Rider 210",
     "protected_party_type": "delivery_partner",
     "protected_amount": 85.59,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1011",
@@ -592,7 +580,7 @@
     "protected_party_name": "Rider 211",
     "protected_party_type": "delivery_partner",
     "protected_amount": 95.22,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1012",
@@ -645,7 +633,7 @@
     "protected_party_name": "Rider 212",
     "protected_party_type": "delivery_partner",
     "protected_amount": 90.52,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1013",
@@ -698,7 +686,7 @@
     "protected_party_name": "Rider 213",
     "protected_party_type": "delivery_partner",
     "protected_amount": 76.32,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1014",
@@ -751,7 +739,7 @@
     "protected_party_name": "Rider 214",
     "protected_party_type": "delivery_partner",
     "protected_amount": 80.79,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1015",
@@ -804,7 +792,7 @@
     "protected_party_name": "Rider 215",
     "protected_party_type": "delivery_partner",
     "protected_amount": 71.38,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1016",
@@ -857,7 +845,7 @@
     "protected_party_name": "Cream Stone Ice Cream",
     "protected_party_type": "restaurant",
     "protected_amount": 468.44,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1017",
@@ -910,7 +898,7 @@
     "protected_party_name": "Burger King",
     "protected_party_type": "restaurant",
     "protected_amount": 592.29,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1018",
@@ -963,7 +951,7 @@
     "protected_party_name": "Domino's Pizza",
     "protected_party_type": "restaurant",
     "protected_amount": 476.65,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1019",
@@ -1016,7 +1004,7 @@
     "protected_party_name": "Subway Fresh Sandwiches",
     "protected_party_type": "restaurant",
     "protected_amount": 535.58,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1020",
@@ -1069,7 +1057,7 @@
     "protected_party_name": "Nando's Flame Grilled Chicken",
     "protected_party_type": "restaurant",
     "protected_amount": 467.85,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1021",
@@ -1122,7 +1110,7 @@
     "protected_party_name": "Behrouz Biryani",
     "protected_party_type": "restaurant",
     "protected_amount": 429.43,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1022",
@@ -1175,7 +1163,7 @@
     "protected_party_name": "California Burrito",
     "protected_party_type": "restaurant",
     "protected_amount": 506.57,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1023",
@@ -1228,7 +1216,7 @@
     "protected_party_name": "Krispy Kreme Doughnuts",
     "protected_party_type": "restaurant",
     "protected_amount": 428.71,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1024",
@@ -1281,7 +1269,7 @@
     "protected_party_name": "Faasos Wraps",
     "protected_party_type": "restaurant",
     "protected_amount": 391.06,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1025",
@@ -1334,7 +1322,7 @@
     "protected_party_name": "Keventers Milkshakes",
     "protected_party_type": "restaurant",
     "protected_amount": 343.3,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1026",
@@ -1387,7 +1375,7 @@
     "protected_party_name": "Chaayos Snacks",
     "protected_party_type": "restaurant",
     "protected_amount": 334.46,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1027",
@@ -1440,7 +1428,7 @@
     "protected_party_name": "Wow! Momo",
     "protected_party_type": "restaurant",
     "protected_amount": 343.69,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1028",
@@ -1493,7 +1481,7 @@
     "protected_party_name": "Starbucks Coffee",
     "protected_party_type": "restaurant",
     "protected_amount": 686.38,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1029",
@@ -1546,7 +1534,7 @@
     "protected_party_name": "Leon's Burgers",
     "protected_party_type": "restaurant",
     "protected_amount": 401.56,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1030",
@@ -1599,7 +1587,7 @@
     "protected_party_name": "Mani's Dum Biryani",
     "protected_party_type": "restaurant",
     "protected_amount": 496.24,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1031",
@@ -1652,7 +1640,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1032",
@@ -1705,7 +1693,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1033",
@@ -1758,7 +1746,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1034",
@@ -1811,7 +1799,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1035",
@@ -1864,7 +1852,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1036",
@@ -1917,7 +1905,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1037",
@@ -1970,7 +1958,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1038",
@@ -2023,7 +2011,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1039",
@@ -2076,7 +2064,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1040",
@@ -2129,7 +2117,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1041",
@@ -2182,7 +2170,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1042",
@@ -2235,7 +2223,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1043",
@@ -2288,7 +2276,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1044",
@@ -2341,7 +2329,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1045",
@@ -2394,7 +2382,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1046",
@@ -2447,7 +2435,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1047",
@@ -2500,7 +2488,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1048",
@@ -2553,7 +2541,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1049",
@@ -2606,7 +2594,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1050",
@@ -2659,7 +2647,7 @@
     "protected_party_name": "",
     "protected_party_type": "",
     "protected_amount": 0,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1051",
@@ -2712,7 +2700,7 @@
     "protected_party_name": "Punjab Grill",
     "protected_party_type": "restaurant",
     "protected_amount": 470,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   },
   {
     "case_id": "case_ord_1052",
@@ -2765,165 +2753,6 @@
     "protected_party_name": "Truffles Burgers",
     "protected_party_type": "restaurant",
     "protected_amount": 530,
-    "evaluated_at": "2026-08-29T03:20:04Z"
-  },
-  {
-    "case_id": "case_ord_1053",
-    "order_id": "ord_1053",
-    "complaint_id": "cmp_5053",
-    "archetype": "platform_dispatch_error",
-    "fault_attribution": {
-      "restaurant": 0,
-      "delivery_partner": 0,
-      "platform": 100,
-      "customer": 0
-    },
-    "confidence": 92,
-    "status": "AUTO_RESOLVED",
-    "primary_cause": "platform_dispatch_error",
-    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
-    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
-    "reversals": [
-      {
-        "party": "restaurant",
-        "party_id": "rest_603",
-        "party_name": "Behrouz Biryani",
-        "original_amount": 350,
-        "fault_percentage": 0,
-        "reversal_amount": 0,
-        "net_retained": 350
-      },
-      {
-        "party": "delivery_partner",
-        "party_id": "dp_703",
-        "party_name": "Delivery Partner 703",
-        "original_amount": 80,
-        "fault_percentage": 0,
-        "reversal_amount": 0,
-        "net_retained": 80
-      },
-      {
-        "party": "platform",
-        "party_id": "swiggy_platform",
-        "party_name": "Razorpay Marketplace Platform",
-        "original_amount": 40,
-        "fault_percentage": 100,
-        "reversal_amount": 40,
-        "net_retained": 0
-      }
-    ],
-    "total_refund_to_customer": 40,
-    "total_dispute_amount": 470,
-    "is_innocent_party_protected": true,
-    "protected_party_name": "Behrouz Biryani",
-    "protected_party_type": "restaurant",
-    "protected_amount": 350,
-    "evaluated_at": "2026-08-29T03:20:04Z"
-  },
-  {
-    "case_id": "case_ord_1054",
-    "order_id": "ord_1054",
-    "complaint_id": "cmp_5054",
-    "archetype": "platform_dispatch_error",
-    "fault_attribution": {
-      "restaurant": 0,
-      "delivery_partner": 0,
-      "platform": 100,
-      "customer": 0
-    },
-    "confidence": 92,
-    "status": "AUTO_RESOLVED",
-    "primary_cause": "platform_dispatch_error",
-    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
-    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
-    "reversals": [
-      {
-        "party": "restaurant",
-        "party_id": "rest_604",
-        "party_name": "Wow! Momo",
-        "original_amount": 270,
-        "fault_percentage": 0,
-        "reversal_amount": 0,
-        "net_retained": 270
-      },
-      {
-        "party": "delivery_partner",
-        "party_id": "dp_704",
-        "party_name": "Delivery Partner 704",
-        "original_amount": 60,
-        "fault_percentage": 0,
-        "reversal_amount": 0,
-        "net_retained": 60
-      },
-      {
-        "party": "platform",
-        "party_id": "swiggy_platform",
-        "party_name": "Razorpay Marketplace Platform",
-        "original_amount": 30,
-        "fault_percentage": 100,
-        "reversal_amount": 30,
-        "net_retained": 0
-      }
-    ],
-    "total_refund_to_customer": 30,
-    "total_dispute_amount": 360,
-    "is_innocent_party_protected": true,
-    "protected_party_name": "Wow! Momo",
-    "protected_party_type": "restaurant",
-    "protected_amount": 270,
-    "evaluated_at": "2026-08-29T03:20:04Z"
-  },
-  {
-    "case_id": "case_ord_1055",
-    "order_id": "ord_1055",
-    "complaint_id": "cmp_5055",
-    "archetype": "platform_dispatch_error",
-    "fault_attribution": {
-      "restaurant": 0,
-      "delivery_partner": 0,
-      "platform": 100,
-      "customer": 0
-    },
-    "confidence": 92,
-    "status": "AUTO_RESOLVED",
-    "primary_cause": "platform_dispatch_error",
-    "reasoning": "Telemetry confirms platform auto-dispatch failure. Merchant prepared order in 12 mins and Delivery Partner completed transit in 12 mins. Delay originated solely within platform routing infrastructure.",
-    "justification_memo": "100% of customer refund absorbed by Platform Service Reliability subsidy. Merchant and Delivery Partner retain full split.",
-    "reversals": [
-      {
-        "party": "restaurant",
-        "party_id": "rest_605",
-        "party_name": "Subway",
-        "original_amount": 470,
-        "fault_percentage": 0,
-        "reversal_amount": 0,
-        "net_retained": 470
-      },
-      {
-        "party": "delivery_partner",
-        "party_id": "dp_705",
-        "party_name": "Delivery Partner 705",
-        "original_amount": 95,
-        "fault_percentage": 0,
-        "reversal_amount": 0,
-        "net_retained": 95
-      },
-      {
-        "party": "platform",
-        "party_id": "swiggy_platform",
-        "party_name": "Razorpay Marketplace Platform",
-        "original_amount": 55,
-        "fault_percentage": 100,
-        "reversal_amount": 55,
-        "net_retained": 0
-      }
-    ],
-    "total_refund_to_customer": 55,
-    "total_dispute_amount": 620,
-    "is_innocent_party_protected": true,
-    "protected_party_name": "Subway",
-    "protected_party_type": "restaurant",
-    "protected_amount": 470,
-    "evaluated_at": "2026-08-29T03:20:04Z"
+    "evaluated_at": "2026-08-29T03:27:00Z"
   }
 ]
