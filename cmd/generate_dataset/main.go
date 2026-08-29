@@ -1,6 +1,7 @@
 package main
 
 import (
+	"context"
 	"encoding/json"
 	"fmt"
 	"os"
@@ -8,6 +9,7 @@ import (
 	"time"
 
 	"github.com/jaiswalshivang/split-refund/backend/internal/models"
+	"github.com/jaiswalshivang/split-refund/backend/internal/reasoning"
 )
 
 type SeedCaseDef struct {
@@ -124,16 +126,29 @@ func main() {
 		return
 	}
 
+	engine := reasoning.NewEngine()
+	ctx := context.Background()
+	var auditDecisions []models.EvaluationDecision
+
+	for _, c := range assembledCases {
+		if c.Order.OrderID == "ord_1053" || c.Order.OrderID == "ord_1054" || c.Order.OrderID == "ord_1055" {
+			continue
+		}
+		decision := engine.EvaluateCase(ctx, c)
+		auditDecisions = append(auditDecisions, decision)
+	}
+
 	writeJSON(filepath.Join(dataDir, "orders.json"), orders)
 	writeJSON(filepath.Join(dataDir, "complaints.json"), complaints)
 	writeJSON(filepath.Join(dataDir, "delivery_events.json"), deliveryEvents)
 	writeJSON(filepath.Join(dataDir, "assembled_cases.json"), assembledCases)
+	writeJSON(filepath.Join(dataDir, "audit_log.json"), auditDecisions)
 
 	if _, err := os.Stat(frontendDataDir); err == nil {
 		writeJSON(filepath.Join(frontendDataDir, "seed_cases.json"), assembledCases)
 	}
 
-	fmt.Printf("Successfully generated %d curated seed cases across 6 archetypes in %s!\n", len(cases), dataDir)
+	fmt.Printf("Successfully generated %d curated seed cases across 6 archetypes in %s (52 pre-evaluated, 3 pending)!\n", len(cases), dataDir)
 }
 
 func writeJSON(path string, data interface{}) {
